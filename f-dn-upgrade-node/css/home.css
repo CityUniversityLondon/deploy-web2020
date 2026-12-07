@@ -1238,10 +1238,7 @@
 .fa-utility-fill,
 .fa-whiteboard,
 .fa {
-  --_fa-family: var(
-      --fa-family,
-      var(--fa-style-family, 'Font Awesome 7 Pro')
-  );
+  --_fa-family: var(--fa-family, var(--fa-style-family, 'Font Awesome 7 Pro'));
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   display: var(--fa-display, inline-block);
@@ -1257,22 +1254,172 @@
   width: var(--fa-width, 1.25em);
 }
 
-:is(.fas, .fass, .far, .fasr, .fal, .fasl, .fat, .fast, .fad, .fadr, .fadl, .fadt, .fasds, .fasdr, .fasdl, .fasdt, .fab, .faslr, .faslpr, .fawsb, .fatl, .fans, .fands, .faes, .fagt, .fajr, .fajfr, .fajdr, .facr, .fausb, .faudsb, .faufsb, .fa-solid, .navigation--primary .navigation--primary__level1 .navigation__button:first-child:after, .fa-semibold, .fa-regular, .fa-light, .fa-thin, .fa-brands, .fa-classic, .fa-duotone, .fa-sharp, .fa-sharp-duotone, .fa-chisel, .fa-etch, .fa-graphite, .fa-jelly, .fa-jelly-duo, .fa-jelly-fill, .fa-notdog, .fa-notdog-duo, .fa-slab, .fa-slab-press, .fa-thumbprint, .fa-utility, .fa-utility-duo, .fa-utility-fill, .fa-whiteboard, .fa)::before {
+:is(.fas,
+.fass,
+.far,
+.fasr,
+.fal,
+.fasl,
+.fat,
+.fast,
+.fad,
+.fadr,
+.fadl,
+.fadt,
+.fasds,
+.fasdr,
+.fasdl,
+.fasdt,
+.fab,
+.faslr,
+.faslpr,
+.fawsb,
+.fatl,
+.fans,
+.fands,
+.faes,
+.fagt,
+.fajr,
+.fajfr,
+.fajdr,
+.facr,
+.fausb,
+.faudsb,
+.faufsb,
+.fa-solid,
+.navigation--primary .navigation--primary__level1 .navigation__button:first-child:after,
+.fa-semibold,
+.fa-regular,
+.fa-light,
+.fa-thin,
+.fa-brands,
+.fa-classic,
+.fa-duotone,
+.fa-sharp,
+.fa-sharp-duotone,
+.fa-chisel,
+.fa-etch,
+.fa-graphite,
+.fa-jelly,
+.fa-jelly-duo,
+.fa-jelly-fill,
+.fa-notdog,
+.fa-notdog-duo,
+.fa-slab,
+.fa-slab-press,
+.fa-thumbprint,
+.fa-utility,
+.fa-utility-duo,
+.fa-utility-fill,
+.fa-whiteboard,
+.fa)::before {
   content: var(--fa)/"";
 }
 
 @supports not (content: ""/"") {
-  :is(.fas, .fass, .far, .fasr, .fal, .fasl, .fat, .fast, .fad, .fadr, .fadl, .fadt, .fasds, .fasdr, .fasdl, .fasdt, .fab, .faslr, .faslpr, .fawsb, .fatl, .fans, .fands, .faes, .fagt, .fajr, .fajfr, .fajdr, .facr, .fausb, .faudsb, .faufsb, .fa-solid, .navigation--primary .navigation--primary__level1 .navigation__button:first-child:after, .fa-semibold, .fa-regular, .fa-light, .fa-thin, .fa-brands, .fa-classic, .fa-duotone, .fa-sharp, .fa-sharp-duotone, .fa-chisel, .fa-etch, .fa-graphite, .fa-jelly, .fa-jelly-duo, .fa-jelly-fill, .fa-notdog, .fa-notdog-duo, .fa-slab, .fa-slab-press, .fa-thumbprint, .fa-utility, .fa-utility-duo, .fa-utility-fill, .fa-whiteboard, .fa)::before {
+  :is(.fas,
+  .fass,
+  .far,
+  .fasr,
+  .fal,
+  .fasl,
+  .fat,
+  .fast,
+  .fad,
+  .fadr,
+  .fadl,
+  .fadt,
+  .fasds,
+  .fasdr,
+  .fasdl,
+  .fasdt,
+  .fab,
+  .faslr,
+  .faslpr,
+  .fawsb,
+  .fatl,
+  .fans,
+  .fands,
+  .faes,
+  .fagt,
+  .fajr,
+  .fajfr,
+  .fajdr,
+  .facr,
+  .fausb,
+  .faudsb,
+  .faufsb,
+  .fa-solid,
+  .navigation--primary .navigation--primary__level1 .navigation__button:first-child:after,
+  .fa-semibold,
+  .fa-regular,
+  .fa-light,
+  .fa-thin,
+  .fa-brands,
+  .fa-classic,
+  .fa-duotone,
+  .fa-sharp,
+  .fa-sharp-duotone,
+  .fa-chisel,
+  .fa-etch,
+  .fa-graphite,
+  .fa-jelly,
+  .fa-jelly-duo,
+  .fa-jelly-fill,
+  .fa-notdog,
+  .fa-notdog-duo,
+  .fa-slab,
+  .fa-slab-press,
+  .fa-thumbprint,
+  .fa-utility,
+  .fa-utility-duo,
+  .fa-utility-fill,
+  .fa-whiteboard,
+  .fa)::before {
     content: var(--fa);
   }
 }
-:is(.fad, .fa-duotone, .fadr, .fadl, .fadt, .fasds, .fa-sharp-duotone, .fasdr, .fasdl, .fasdt, .fatl, .fa-thumbprint, .fands, .fa-notdog-duo, .fajdr, .fa-jelly-duo, .faudsb, .fa-utility-duo)::after {
+:is(.fad,
+.fa-duotone,
+.fadr,
+.fadl,
+.fadt,
+.fasds,
+.fa-sharp-duotone,
+.fasdr,
+.fasdl,
+.fasdt,
+.fatl,
+.fa-thumbprint,
+.fands,
+.fa-notdog-duo,
+.fajdr,
+.fa-jelly-duo,
+.faudsb,
+.fa-utility-duo)::after {
   content: var(--fa)/"";
   font-feature-settings: "ss01";
 }
 
 @supports not (content: ""/"") {
-  :is(.fad, .fa-duotone, .fadr, .fadl, .fadt, .fasds, .fa-sharp-duotone, .fasdr, .fasdl, .fasdt, .fatl, .fa-thumbprint, .fands, .fa-notdog-duo, .fajdr, .fa-jelly-duo, .faudsb, .fa-utility-duo)::after {
+  :is(.fad,
+  .fa-duotone,
+  .fadr,
+  .fadl,
+  .fadt,
+  .fasds,
+  .fa-sharp-duotone,
+  .fasdr,
+  .fasdl,
+  .fasdt,
+  .fatl,
+  .fa-thumbprint,
+  .fands,
+  .fa-notdog-duo,
+  .fajdr,
+  .fa-jelly-duo,
+  .faudsb,
+  .fa-utility-duo)::after {
     content: var(--fa);
   }
 }
@@ -2494,11 +2641,9 @@
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-brands: 'Font Awesome 7 Brands';
-  --fa-font-brands: normal 400 1em/1
-      var(--fa-family-brands);
+  --fa-font-brands: normal 400 1em/1 var(--fa-family-brands);
 }
 
 @font-face {
@@ -2506,7 +2651,7 @@
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-brands-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-brands-400.woff2?v=a33433da");
 }
 .fab,
 .fa-brands,
@@ -2616,15 +2761,11 @@
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-duotone: 'Font Awesome 7 Duotone';
-  --fa-font-duotone: normal 900 1em/1
-      var(--fa-family-duotone);
+  --fa-font-duotone: normal 900 1em/1 var(--fa-family-duotone);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-duotone: var(
-      --fa-family-duotone
-  );
+  --fa-style-family-duotone: var(--fa-family-duotone);
 }
 
 @font-face {
@@ -2632,7 +2773,7 @@
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-duotone-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-duotone-900.woff2?v=a33433da");
 }
 .fad,
 .fa-duotone {
@@ -2683,15 +2824,11 @@
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-solid: normal 900 1em/1
-      var(--fa-family-classic);
+  --fa-font-solid: normal 900 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -2699,7 +2836,7 @@
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-solid-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-solid-900.woff2?v=a33433da");
 }
 .fas {
   --fa-family: var(--fa-family-classic);
@@ -2719,15 +2856,11 @@
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-regular: normal 400 1em/1
-      var(--fa-family-classic);
+  --fa-font-regular: normal 400 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -2735,7 +2868,7 @@
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-regular-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-regular-400.woff2?v=a33433da");
 }
 .far {
   --fa-family: var(--fa-family-classic);
@@ -2755,15 +2888,11 @@
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-light: normal 300 1em/1
-      var(--fa-family-classic);
+  --fa-font-light: normal 300 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -2771,7 +2900,7 @@
   font-style: normal;
   font-weight: 300;
   font-display: block;
-  src: url("../fonts/fa-light-300.woff2?v=3154f1cf");
+  src: url("../fonts/fa-light-300.woff2?v=a33433da");
 }
 .fal {
   --fa-family: var(--fa-family-classic);
@@ -2791,15 +2920,11 @@
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-thin: normal 100 1em/1
-      var(--fa-family-classic);
+  --fa-font-thin: normal 100 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -2807,7 +2932,7 @@
   font-style: normal;
   font-weight: 100;
   font-display: block;
-  src: url("../fonts/fa-thin-100.woff2?v=3154f1cf");
+  src: url("../fonts/fa-thin-100.woff2?v=a33433da");
 }
 .fat {
   --fa-family: var(--fa-family-classic);
@@ -2827,11 +2952,9 @@
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-solid: normal 900 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-solid: normal 900 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -2841,7 +2964,7 @@
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-sharp-solid-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-solid-900.woff2?v=a33433da");
 }
 .fass {
   --fa-family: var(--fa-family-sharp);
@@ -2861,11 +2984,9 @@
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-regular: normal 400 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-regular: normal 400 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -2875,7 +2996,7 @@
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-sharp-regular-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-regular-400.woff2?v=a33433da");
 }
 .fasr {
   --fa-family: var(--fa-family-sharp);
@@ -2895,11 +3016,9 @@
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-light: normal 300 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-light: normal 300 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -2909,7 +3028,7 @@
   font-style: normal;
   font-weight: 300;
   font-display: block;
-  src: url("../fonts/fa-sharp-light-300.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-light-300.woff2?v=a33433da");
 }
 .fasl {
   --fa-family: var(--fa-family-sharp);
@@ -2929,11 +3048,9 @@
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-thin: normal 100 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-thin: normal 100 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -2943,7 +3060,7 @@
   font-style: normal;
   font-weight: 100;
   font-display: block;
-  src: url("../fonts/fa-sharp-thin-100.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-thin-100.woff2?v=a33433da");
 }
 .fast {
   --fa-family: var(--fa-family-sharp);
@@ -6342,10 +6459,7 @@ main .navigation--secondary + article {
 .fa-utility-fill,
 .fa-whiteboard,
 .fa {
-  --_fa-family: var(
-      --fa-family,
-      var(--fa-style-family, 'Font Awesome 7 Pro')
-  );
+  --_fa-family: var(--fa-family, var(--fa-style-family, 'Font Awesome 7 Pro'));
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   display: var(--fa-display, inline-block);
@@ -6361,22 +6475,170 @@ main .navigation--secondary + article {
   width: var(--fa-width, 1.25em);
 }
 
-:is(.fas, .fass, .far, .fasr, .fal, .fasl, .fat, .fast, .fad, .fadr, .fadl, .fadt, .fasds, .fasdr, .fasdl, .fasdt, .fab, .faslr, .faslpr, .fawsb, .fatl, .fans, .fands, .faes, .fagt, .fajr, .fajfr, .fajdr, .facr, .fausb, .faudsb, .faufsb, .fa-solid, .fa-semibold, .fa-regular, .fa-light, .fa-thin, .fa-brands, .fa-classic, .fa-duotone, .fa-sharp, .fa-sharp-duotone, .fa-chisel, .fa-etch, .fa-graphite, .fa-jelly, .fa-jelly-duo, .fa-jelly-fill, .fa-notdog, .fa-notdog-duo, .fa-slab, .fa-slab-press, .fa-thumbprint, .fa-utility, .fa-utility-duo, .fa-utility-fill, .fa-whiteboard, .fa)::before {
+:is(.fas,
+.fass,
+.far,
+.fasr,
+.fal,
+.fasl,
+.fat,
+.fast,
+.fad,
+.fadr,
+.fadl,
+.fadt,
+.fasds,
+.fasdr,
+.fasdl,
+.fasdt,
+.fab,
+.faslr,
+.faslpr,
+.fawsb,
+.fatl,
+.fans,
+.fands,
+.faes,
+.fagt,
+.fajr,
+.fajfr,
+.fajdr,
+.facr,
+.fausb,
+.faudsb,
+.faufsb,
+.fa-solid,
+.fa-semibold,
+.fa-regular,
+.fa-light,
+.fa-thin,
+.fa-brands,
+.fa-classic,
+.fa-duotone,
+.fa-sharp,
+.fa-sharp-duotone,
+.fa-chisel,
+.fa-etch,
+.fa-graphite,
+.fa-jelly,
+.fa-jelly-duo,
+.fa-jelly-fill,
+.fa-notdog,
+.fa-notdog-duo,
+.fa-slab,
+.fa-slab-press,
+.fa-thumbprint,
+.fa-utility,
+.fa-utility-duo,
+.fa-utility-fill,
+.fa-whiteboard,
+.fa)::before {
   content: var(--fa)/"";
 }
 
 @supports not (content: ""/"") {
-  :is(.fas, .fass, .far, .fasr, .fal, .fasl, .fat, .fast, .fad, .fadr, .fadl, .fadt, .fasds, .fasdr, .fasdl, .fasdt, .fab, .faslr, .faslpr, .fawsb, .fatl, .fans, .fands, .faes, .fagt, .fajr, .fajfr, .fajdr, .facr, .fausb, .faudsb, .faufsb, .fa-solid, .fa-semibold, .fa-regular, .fa-light, .fa-thin, .fa-brands, .fa-classic, .fa-duotone, .fa-sharp, .fa-sharp-duotone, .fa-chisel, .fa-etch, .fa-graphite, .fa-jelly, .fa-jelly-duo, .fa-jelly-fill, .fa-notdog, .fa-notdog-duo, .fa-slab, .fa-slab-press, .fa-thumbprint, .fa-utility, .fa-utility-duo, .fa-utility-fill, .fa-whiteboard, .fa)::before {
+  :is(.fas,
+  .fass,
+  .far,
+  .fasr,
+  .fal,
+  .fasl,
+  .fat,
+  .fast,
+  .fad,
+  .fadr,
+  .fadl,
+  .fadt,
+  .fasds,
+  .fasdr,
+  .fasdl,
+  .fasdt,
+  .fab,
+  .faslr,
+  .faslpr,
+  .fawsb,
+  .fatl,
+  .fans,
+  .fands,
+  .faes,
+  .fagt,
+  .fajr,
+  .fajfr,
+  .fajdr,
+  .facr,
+  .fausb,
+  .faudsb,
+  .faufsb,
+  .fa-solid,
+  .fa-semibold,
+  .fa-regular,
+  .fa-light,
+  .fa-thin,
+  .fa-brands,
+  .fa-classic,
+  .fa-duotone,
+  .fa-sharp,
+  .fa-sharp-duotone,
+  .fa-chisel,
+  .fa-etch,
+  .fa-graphite,
+  .fa-jelly,
+  .fa-jelly-duo,
+  .fa-jelly-fill,
+  .fa-notdog,
+  .fa-notdog-duo,
+  .fa-slab,
+  .fa-slab-press,
+  .fa-thumbprint,
+  .fa-utility,
+  .fa-utility-duo,
+  .fa-utility-fill,
+  .fa-whiteboard,
+  .fa)::before {
     content: var(--fa);
   }
 }
-:is(.fad, .fa-duotone, .fadr, .fadl, .fadt, .fasds, .fa-sharp-duotone, .fasdr, .fasdl, .fasdt, .fatl, .fa-thumbprint, .fands, .fa-notdog-duo, .fajdr, .fa-jelly-duo, .faudsb, .fa-utility-duo)::after {
+:is(.fad,
+.fa-duotone,
+.fadr,
+.fadl,
+.fadt,
+.fasds,
+.fa-sharp-duotone,
+.fasdr,
+.fasdl,
+.fasdt,
+.fatl,
+.fa-thumbprint,
+.fands,
+.fa-notdog-duo,
+.fajdr,
+.fa-jelly-duo,
+.faudsb,
+.fa-utility-duo)::after {
   content: var(--fa)/"";
   font-feature-settings: "ss01";
 }
 
 @supports not (content: ""/"") {
-  :is(.fad, .fa-duotone, .fadr, .fadl, .fadt, .fasds, .fa-sharp-duotone, .fasdr, .fasdl, .fasdt, .fatl, .fa-thumbprint, .fands, .fa-notdog-duo, .fajdr, .fa-jelly-duo, .faudsb, .fa-utility-duo)::after {
+  :is(.fad,
+  .fa-duotone,
+  .fadr,
+  .fadl,
+  .fadt,
+  .fasds,
+  .fa-sharp-duotone,
+  .fasdr,
+  .fasdl,
+  .fasdt,
+  .fatl,
+  .fa-thumbprint,
+  .fands,
+  .fa-notdog-duo,
+  .fajdr,
+  .fa-jelly-duo,
+  .faudsb,
+  .fa-utility-duo)::after {
     content: var(--fa);
   }
 }
@@ -7599,11 +7861,9 @@ main .navigation--secondary + article {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-brands: 'Font Awesome 7 Brands';
-  --fa-font-brands: normal 400 1em/1
-      var(--fa-family-brands);
+  --fa-font-brands: normal 400 1em/1 var(--fa-family-brands);
 }
 
 @font-face {
@@ -7611,7 +7871,7 @@ main .navigation--secondary + article {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-brands-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-brands-400.woff2?v=a33433da");
 }
 .fab,
 .fa-brands,
@@ -7721,15 +7981,11 @@ main .navigation--secondary + article {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-duotone: 'Font Awesome 7 Duotone';
-  --fa-font-duotone: normal 900 1em/1
-      var(--fa-family-duotone);
+  --fa-font-duotone: normal 900 1em/1 var(--fa-family-duotone);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-duotone: var(
-      --fa-family-duotone
-  );
+  --fa-style-family-duotone: var(--fa-family-duotone);
 }
 
 @font-face {
@@ -7737,7 +7993,7 @@ main .navigation--secondary + article {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-duotone-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-duotone-900.woff2?v=a33433da");
 }
 .fad,
 .fa-duotone {
@@ -7788,15 +8044,11 @@ main .navigation--secondary + article {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-solid: normal 900 1em/1
-      var(--fa-family-classic);
+  --fa-font-solid: normal 900 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -7804,7 +8056,7 @@ main .navigation--secondary + article {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-solid-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-solid-900.woff2?v=a33433da");
 }
 .fas {
   --fa-family: var(--fa-family-classic);
@@ -7824,15 +8076,11 @@ main .navigation--secondary + article {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-regular: normal 400 1em/1
-      var(--fa-family-classic);
+  --fa-font-regular: normal 400 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -7840,7 +8088,7 @@ main .navigation--secondary + article {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-regular-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-regular-400.woff2?v=a33433da");
 }
 .far {
   --fa-family: var(--fa-family-classic);
@@ -7860,15 +8108,11 @@ main .navigation--secondary + article {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-light: normal 300 1em/1
-      var(--fa-family-classic);
+  --fa-font-light: normal 300 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -7876,7 +8120,7 @@ main .navigation--secondary + article {
   font-style: normal;
   font-weight: 300;
   font-display: block;
-  src: url("../fonts/fa-light-300.woff2?v=3154f1cf");
+  src: url("../fonts/fa-light-300.woff2?v=a33433da");
 }
 .fal {
   --fa-family: var(--fa-family-classic);
@@ -7896,15 +8140,11 @@ main .navigation--secondary + article {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-thin: normal 100 1em/1
-      var(--fa-family-classic);
+  --fa-font-thin: normal 100 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -7912,7 +8152,7 @@ main .navigation--secondary + article {
   font-style: normal;
   font-weight: 100;
   font-display: block;
-  src: url("../fonts/fa-thin-100.woff2?v=3154f1cf");
+  src: url("../fonts/fa-thin-100.woff2?v=a33433da");
 }
 .fat {
   --fa-family: var(--fa-family-classic);
@@ -7932,11 +8172,9 @@ main .navigation--secondary + article {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-solid: normal 900 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-solid: normal 900 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -7946,7 +8184,7 @@ main .navigation--secondary + article {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-sharp-solid-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-solid-900.woff2?v=a33433da");
 }
 .fass {
   --fa-family: var(--fa-family-sharp);
@@ -7966,11 +8204,9 @@ main .navigation--secondary + article {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-regular: normal 400 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-regular: normal 400 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -7980,7 +8216,7 @@ main .navigation--secondary + article {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-sharp-regular-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-regular-400.woff2?v=a33433da");
 }
 .fasr {
   --fa-family: var(--fa-family-sharp);
@@ -8000,11 +8236,9 @@ main .navigation--secondary + article {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-light: normal 300 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-light: normal 300 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -8014,7 +8248,7 @@ main .navigation--secondary + article {
   font-style: normal;
   font-weight: 300;
   font-display: block;
-  src: url("../fonts/fa-sharp-light-300.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-light-300.woff2?v=a33433da");
 }
 .fasl {
   --fa-family: var(--fa-family-sharp);
@@ -8034,11 +8268,9 @@ main .navigation--secondary + article {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-thin: normal 100 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-thin: normal 100 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -8048,7 +8280,7 @@ main .navigation--secondary + article {
   font-style: normal;
   font-weight: 100;
   font-display: block;
-  src: url("../fonts/fa-sharp-thin-100.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-thin-100.woff2?v=a33433da");
 }
 .fast {
   --fa-family: var(--fa-family-sharp);
@@ -11148,10 +11380,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
 .fa-utility-fill,
 .fa-whiteboard,
 .fa {
-  --_fa-family: var(
-      --fa-family,
-      var(--fa-style-family, 'Font Awesome 7 Pro')
-  );
+  --_fa-family: var(--fa-family, var(--fa-style-family, 'Font Awesome 7 Pro'));
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   display: var(--fa-display, inline-block);
@@ -11167,22 +11396,170 @@ iframe[src*=issuu], iframe[src*=prezi] {
   width: var(--fa-width, 1.25em);
 }
 
-:is(.fas, .fass, .far, .fasr, .fal, .fasl, .fat, .fast, .fad, .fadr, .fadl, .fadt, .fasds, .fasdr, .fasdl, .fasdt, .fab, .faslr, .faslpr, .fawsb, .fatl, .fans, .fands, .faes, .fagt, .fajr, .fajfr, .fajdr, .facr, .fausb, .faudsb, .faufsb, .fa-solid, .fa-semibold, .fa-regular, .fa-light, .fa-thin, .fa-brands, .fa-classic, .fa-duotone, .fa-sharp, .fa-sharp-duotone, .fa-chisel, .fa-etch, .fa-graphite, .fa-jelly, .fa-jelly-duo, .fa-jelly-fill, .fa-notdog, .fa-notdog-duo, .fa-slab, .fa-slab-press, .fa-thumbprint, .fa-utility, .fa-utility-duo, .fa-utility-fill, .fa-whiteboard, .fa)::before {
+:is(.fas,
+.fass,
+.far,
+.fasr,
+.fal,
+.fasl,
+.fat,
+.fast,
+.fad,
+.fadr,
+.fadl,
+.fadt,
+.fasds,
+.fasdr,
+.fasdl,
+.fasdt,
+.fab,
+.faslr,
+.faslpr,
+.fawsb,
+.fatl,
+.fans,
+.fands,
+.faes,
+.fagt,
+.fajr,
+.fajfr,
+.fajdr,
+.facr,
+.fausb,
+.faudsb,
+.faufsb,
+.fa-solid,
+.fa-semibold,
+.fa-regular,
+.fa-light,
+.fa-thin,
+.fa-brands,
+.fa-classic,
+.fa-duotone,
+.fa-sharp,
+.fa-sharp-duotone,
+.fa-chisel,
+.fa-etch,
+.fa-graphite,
+.fa-jelly,
+.fa-jelly-duo,
+.fa-jelly-fill,
+.fa-notdog,
+.fa-notdog-duo,
+.fa-slab,
+.fa-slab-press,
+.fa-thumbprint,
+.fa-utility,
+.fa-utility-duo,
+.fa-utility-fill,
+.fa-whiteboard,
+.fa)::before {
   content: var(--fa)/"";
 }
 
 @supports not (content: ""/"") {
-  :is(.fas, .fass, .far, .fasr, .fal, .fasl, .fat, .fast, .fad, .fadr, .fadl, .fadt, .fasds, .fasdr, .fasdl, .fasdt, .fab, .faslr, .faslpr, .fawsb, .fatl, .fans, .fands, .faes, .fagt, .fajr, .fajfr, .fajdr, .facr, .fausb, .faudsb, .faufsb, .fa-solid, .fa-semibold, .fa-regular, .fa-light, .fa-thin, .fa-brands, .fa-classic, .fa-duotone, .fa-sharp, .fa-sharp-duotone, .fa-chisel, .fa-etch, .fa-graphite, .fa-jelly, .fa-jelly-duo, .fa-jelly-fill, .fa-notdog, .fa-notdog-duo, .fa-slab, .fa-slab-press, .fa-thumbprint, .fa-utility, .fa-utility-duo, .fa-utility-fill, .fa-whiteboard, .fa)::before {
+  :is(.fas,
+  .fass,
+  .far,
+  .fasr,
+  .fal,
+  .fasl,
+  .fat,
+  .fast,
+  .fad,
+  .fadr,
+  .fadl,
+  .fadt,
+  .fasds,
+  .fasdr,
+  .fasdl,
+  .fasdt,
+  .fab,
+  .faslr,
+  .faslpr,
+  .fawsb,
+  .fatl,
+  .fans,
+  .fands,
+  .faes,
+  .fagt,
+  .fajr,
+  .fajfr,
+  .fajdr,
+  .facr,
+  .fausb,
+  .faudsb,
+  .faufsb,
+  .fa-solid,
+  .fa-semibold,
+  .fa-regular,
+  .fa-light,
+  .fa-thin,
+  .fa-brands,
+  .fa-classic,
+  .fa-duotone,
+  .fa-sharp,
+  .fa-sharp-duotone,
+  .fa-chisel,
+  .fa-etch,
+  .fa-graphite,
+  .fa-jelly,
+  .fa-jelly-duo,
+  .fa-jelly-fill,
+  .fa-notdog,
+  .fa-notdog-duo,
+  .fa-slab,
+  .fa-slab-press,
+  .fa-thumbprint,
+  .fa-utility,
+  .fa-utility-duo,
+  .fa-utility-fill,
+  .fa-whiteboard,
+  .fa)::before {
     content: var(--fa);
   }
 }
-:is(.fad, .fa-duotone, .fadr, .fadl, .fadt, .fasds, .fa-sharp-duotone, .fasdr, .fasdl, .fasdt, .fatl, .fa-thumbprint, .fands, .fa-notdog-duo, .fajdr, .fa-jelly-duo, .faudsb, .fa-utility-duo)::after {
+:is(.fad,
+.fa-duotone,
+.fadr,
+.fadl,
+.fadt,
+.fasds,
+.fa-sharp-duotone,
+.fasdr,
+.fasdl,
+.fasdt,
+.fatl,
+.fa-thumbprint,
+.fands,
+.fa-notdog-duo,
+.fajdr,
+.fa-jelly-duo,
+.faudsb,
+.fa-utility-duo)::after {
   content: var(--fa)/"";
   font-feature-settings: "ss01";
 }
 
 @supports not (content: ""/"") {
-  :is(.fad, .fa-duotone, .fadr, .fadl, .fadt, .fasds, .fa-sharp-duotone, .fasdr, .fasdl, .fasdt, .fatl, .fa-thumbprint, .fands, .fa-notdog-duo, .fajdr, .fa-jelly-duo, .faudsb, .fa-utility-duo)::after {
+  :is(.fad,
+  .fa-duotone,
+  .fadr,
+  .fadl,
+  .fadt,
+  .fasds,
+  .fa-sharp-duotone,
+  .fasdr,
+  .fasdl,
+  .fasdt,
+  .fatl,
+  .fa-thumbprint,
+  .fands,
+  .fa-notdog-duo,
+  .fajdr,
+  .fa-jelly-duo,
+  .faudsb,
+  .fa-utility-duo)::after {
     content: var(--fa);
   }
 }
@@ -12405,11 +12782,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-brands: 'Font Awesome 7 Brands';
-  --fa-font-brands: normal 400 1em/1
-      var(--fa-family-brands);
+  --fa-font-brands: normal 400 1em/1 var(--fa-family-brands);
 }
 
 @font-face {
@@ -12417,7 +12792,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-brands-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-brands-400.woff2?v=a33433da");
 }
 .fab,
 .fa-brands,
@@ -12527,15 +12902,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-duotone: 'Font Awesome 7 Duotone';
-  --fa-font-duotone: normal 900 1em/1
-      var(--fa-family-duotone);
+  --fa-font-duotone: normal 900 1em/1 var(--fa-family-duotone);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-duotone: var(
-      --fa-family-duotone
-  );
+  --fa-style-family-duotone: var(--fa-family-duotone);
 }
 
 @font-face {
@@ -12543,7 +12914,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-duotone-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-duotone-900.woff2?v=a33433da");
 }
 .fad,
 .fa-duotone {
@@ -12594,15 +12965,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-solid: normal 900 1em/1
-      var(--fa-family-classic);
+  --fa-font-solid: normal 900 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -12610,7 +12977,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-solid-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-solid-900.woff2?v=a33433da");
 }
 .fas {
   --fa-family: var(--fa-family-classic);
@@ -12630,15 +12997,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-regular: normal 400 1em/1
-      var(--fa-family-classic);
+  --fa-font-regular: normal 400 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -12646,7 +13009,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-regular-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-regular-400.woff2?v=a33433da");
 }
 .far {
   --fa-family: var(--fa-family-classic);
@@ -12666,15 +13029,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-light: normal 300 1em/1
-      var(--fa-family-classic);
+  --fa-font-light: normal 300 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -12682,7 +13041,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 300;
   font-display: block;
-  src: url("../fonts/fa-light-300.woff2?v=3154f1cf");
+  src: url("../fonts/fa-light-300.woff2?v=a33433da");
 }
 .fal {
   --fa-family: var(--fa-family-classic);
@@ -12702,15 +13061,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-thin: normal 100 1em/1
-      var(--fa-family-classic);
+  --fa-font-thin: normal 100 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -12718,7 +13073,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 100;
   font-display: block;
-  src: url("../fonts/fa-thin-100.woff2?v=3154f1cf");
+  src: url("../fonts/fa-thin-100.woff2?v=a33433da");
 }
 .fat {
   --fa-family: var(--fa-family-classic);
@@ -12738,11 +13093,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-solid: normal 900 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-solid: normal 900 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -12752,7 +13105,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-sharp-solid-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-solid-900.woff2?v=a33433da");
 }
 .fass {
   --fa-family: var(--fa-family-sharp);
@@ -12772,11 +13125,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-regular: normal 400 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-regular: normal 400 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -12786,7 +13137,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-sharp-regular-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-regular-400.woff2?v=a33433da");
 }
 .fasr {
   --fa-family: var(--fa-family-sharp);
@@ -12806,11 +13157,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-light: normal 300 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-light: normal 300 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -12820,7 +13169,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 300;
   font-display: block;
-  src: url("../fonts/fa-sharp-light-300.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-light-300.woff2?v=a33433da");
 }
 .fasl {
   --fa-family: var(--fa-family-sharp);
@@ -12840,11 +13189,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-thin: normal 100 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-thin: normal 100 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -12854,7 +13201,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 100;
   font-display: block;
-  src: url("../fonts/fa-sharp-thin-100.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-thin-100.woff2?v=a33433da");
 }
 .fast {
   --fa-family: var(--fa-family-sharp);
@@ -15841,10 +16188,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
 .fa-utility-fill,
 .fa-whiteboard,
 .fa {
-  --_fa-family: var(
-      --fa-family,
-      var(--fa-style-family, 'Font Awesome 7 Pro')
-  );
+  --_fa-family: var(--fa-family, var(--fa-style-family, 'Font Awesome 7 Pro'));
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   display: var(--fa-display, inline-block);
@@ -15860,22 +16204,170 @@ iframe[src*=issuu], iframe[src*=prezi] {
   width: var(--fa-width, 1.25em);
 }
 
-:is(.fas, .fass, .far, .fasr, .fal, .fasl, .fat, .fast, .fad, .fadr, .fadl, .fadt, .fasds, .fasdr, .fasdl, .fasdt, .fab, .faslr, .faslpr, .fawsb, .fatl, .fans, .fands, .faes, .fagt, .fajr, .fajfr, .fajdr, .facr, .fausb, .faudsb, .faufsb, .fa-solid, .fa-semibold, .fa-regular, .fa-light, .fa-thin, .fa-brands, .fa-classic, .fa-duotone, .fa-sharp, .fa-sharp-duotone, .fa-chisel, .fa-etch, .fa-graphite, .fa-jelly, .fa-jelly-duo, .fa-jelly-fill, .fa-notdog, .fa-notdog-duo, .fa-slab, .fa-slab-press, .fa-thumbprint, .fa-utility, .fa-utility-duo, .fa-utility-fill, .fa-whiteboard, .fa)::before {
+:is(.fas,
+.fass,
+.far,
+.fasr,
+.fal,
+.fasl,
+.fat,
+.fast,
+.fad,
+.fadr,
+.fadl,
+.fadt,
+.fasds,
+.fasdr,
+.fasdl,
+.fasdt,
+.fab,
+.faslr,
+.faslpr,
+.fawsb,
+.fatl,
+.fans,
+.fands,
+.faes,
+.fagt,
+.fajr,
+.fajfr,
+.fajdr,
+.facr,
+.fausb,
+.faudsb,
+.faufsb,
+.fa-solid,
+.fa-semibold,
+.fa-regular,
+.fa-light,
+.fa-thin,
+.fa-brands,
+.fa-classic,
+.fa-duotone,
+.fa-sharp,
+.fa-sharp-duotone,
+.fa-chisel,
+.fa-etch,
+.fa-graphite,
+.fa-jelly,
+.fa-jelly-duo,
+.fa-jelly-fill,
+.fa-notdog,
+.fa-notdog-duo,
+.fa-slab,
+.fa-slab-press,
+.fa-thumbprint,
+.fa-utility,
+.fa-utility-duo,
+.fa-utility-fill,
+.fa-whiteboard,
+.fa)::before {
   content: var(--fa)/"";
 }
 
 @supports not (content: ""/"") {
-  :is(.fas, .fass, .far, .fasr, .fal, .fasl, .fat, .fast, .fad, .fadr, .fadl, .fadt, .fasds, .fasdr, .fasdl, .fasdt, .fab, .faslr, .faslpr, .fawsb, .fatl, .fans, .fands, .faes, .fagt, .fajr, .fajfr, .fajdr, .facr, .fausb, .faudsb, .faufsb, .fa-solid, .fa-semibold, .fa-regular, .fa-light, .fa-thin, .fa-brands, .fa-classic, .fa-duotone, .fa-sharp, .fa-sharp-duotone, .fa-chisel, .fa-etch, .fa-graphite, .fa-jelly, .fa-jelly-duo, .fa-jelly-fill, .fa-notdog, .fa-notdog-duo, .fa-slab, .fa-slab-press, .fa-thumbprint, .fa-utility, .fa-utility-duo, .fa-utility-fill, .fa-whiteboard, .fa)::before {
+  :is(.fas,
+  .fass,
+  .far,
+  .fasr,
+  .fal,
+  .fasl,
+  .fat,
+  .fast,
+  .fad,
+  .fadr,
+  .fadl,
+  .fadt,
+  .fasds,
+  .fasdr,
+  .fasdl,
+  .fasdt,
+  .fab,
+  .faslr,
+  .faslpr,
+  .fawsb,
+  .fatl,
+  .fans,
+  .fands,
+  .faes,
+  .fagt,
+  .fajr,
+  .fajfr,
+  .fajdr,
+  .facr,
+  .fausb,
+  .faudsb,
+  .faufsb,
+  .fa-solid,
+  .fa-semibold,
+  .fa-regular,
+  .fa-light,
+  .fa-thin,
+  .fa-brands,
+  .fa-classic,
+  .fa-duotone,
+  .fa-sharp,
+  .fa-sharp-duotone,
+  .fa-chisel,
+  .fa-etch,
+  .fa-graphite,
+  .fa-jelly,
+  .fa-jelly-duo,
+  .fa-jelly-fill,
+  .fa-notdog,
+  .fa-notdog-duo,
+  .fa-slab,
+  .fa-slab-press,
+  .fa-thumbprint,
+  .fa-utility,
+  .fa-utility-duo,
+  .fa-utility-fill,
+  .fa-whiteboard,
+  .fa)::before {
     content: var(--fa);
   }
 }
-:is(.fad, .fa-duotone, .fadr, .fadl, .fadt, .fasds, .fa-sharp-duotone, .fasdr, .fasdl, .fasdt, .fatl, .fa-thumbprint, .fands, .fa-notdog-duo, .fajdr, .fa-jelly-duo, .faudsb, .fa-utility-duo)::after {
+:is(.fad,
+.fa-duotone,
+.fadr,
+.fadl,
+.fadt,
+.fasds,
+.fa-sharp-duotone,
+.fasdr,
+.fasdl,
+.fasdt,
+.fatl,
+.fa-thumbprint,
+.fands,
+.fa-notdog-duo,
+.fajdr,
+.fa-jelly-duo,
+.faudsb,
+.fa-utility-duo)::after {
   content: var(--fa)/"";
   font-feature-settings: "ss01";
 }
 
 @supports not (content: ""/"") {
-  :is(.fad, .fa-duotone, .fadr, .fadl, .fadt, .fasds, .fa-sharp-duotone, .fasdr, .fasdl, .fasdt, .fatl, .fa-thumbprint, .fands, .fa-notdog-duo, .fajdr, .fa-jelly-duo, .faudsb, .fa-utility-duo)::after {
+  :is(.fad,
+  .fa-duotone,
+  .fadr,
+  .fadl,
+  .fadt,
+  .fasds,
+  .fa-sharp-duotone,
+  .fasdr,
+  .fasdl,
+  .fasdt,
+  .fatl,
+  .fa-thumbprint,
+  .fands,
+  .fa-notdog-duo,
+  .fajdr,
+  .fa-jelly-duo,
+  .faudsb,
+  .fa-utility-duo)::after {
     content: var(--fa);
   }
 }
@@ -17098,11 +17590,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-brands: 'Font Awesome 7 Brands';
-  --fa-font-brands: normal 400 1em/1
-      var(--fa-family-brands);
+  --fa-font-brands: normal 400 1em/1 var(--fa-family-brands);
 }
 
 @font-face {
@@ -17110,7 +17600,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-brands-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-brands-400.woff2?v=a33433da");
 }
 .fab,
 .fa-brands,
@@ -17220,15 +17710,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-duotone: 'Font Awesome 7 Duotone';
-  --fa-font-duotone: normal 900 1em/1
-      var(--fa-family-duotone);
+  --fa-font-duotone: normal 900 1em/1 var(--fa-family-duotone);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-duotone: var(
-      --fa-family-duotone
-  );
+  --fa-style-family-duotone: var(--fa-family-duotone);
 }
 
 @font-face {
@@ -17236,7 +17722,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-duotone-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-duotone-900.woff2?v=a33433da");
 }
 .fad,
 .fa-duotone {
@@ -17287,15 +17773,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-solid: normal 900 1em/1
-      var(--fa-family-classic);
+  --fa-font-solid: normal 900 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -17303,7 +17785,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-solid-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-solid-900.woff2?v=a33433da");
 }
 .fas {
   --fa-family: var(--fa-family-classic);
@@ -17323,15 +17805,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-regular: normal 400 1em/1
-      var(--fa-family-classic);
+  --fa-font-regular: normal 400 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -17339,7 +17817,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-regular-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-regular-400.woff2?v=a33433da");
 }
 .far {
   --fa-family: var(--fa-family-classic);
@@ -17359,15 +17837,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-light: normal 300 1em/1
-      var(--fa-family-classic);
+  --fa-font-light: normal 300 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -17375,7 +17849,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 300;
   font-display: block;
-  src: url("../fonts/fa-light-300.woff2?v=3154f1cf");
+  src: url("../fonts/fa-light-300.woff2?v=a33433da");
 }
 .fal {
   --fa-family: var(--fa-family-classic);
@@ -17395,15 +17869,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-thin: normal 100 1em/1
-      var(--fa-family-classic);
+  --fa-font-thin: normal 100 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -17411,7 +17881,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 100;
   font-display: block;
-  src: url("../fonts/fa-thin-100.woff2?v=3154f1cf");
+  src: url("../fonts/fa-thin-100.woff2?v=a33433da");
 }
 .fat {
   --fa-family: var(--fa-family-classic);
@@ -17431,11 +17901,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-solid: normal 900 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-solid: normal 900 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -17445,7 +17913,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-sharp-solid-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-solid-900.woff2?v=a33433da");
 }
 .fass {
   --fa-family: var(--fa-family-sharp);
@@ -17465,11 +17933,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-regular: normal 400 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-regular: normal 400 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -17479,7 +17945,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-sharp-regular-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-regular-400.woff2?v=a33433da");
 }
 .fasr {
   --fa-family: var(--fa-family-sharp);
@@ -17499,11 +17965,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-light: normal 300 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-light: normal 300 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -17513,7 +17977,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 300;
   font-display: block;
-  src: url("../fonts/fa-sharp-light-300.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-light-300.woff2?v=a33433da");
 }
 .fasl {
   --fa-family: var(--fa-family-sharp);
@@ -17533,11 +17997,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-thin: normal 100 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-thin: normal 100 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -17547,7 +18009,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 100;
   font-display: block;
-  src: url("../fonts/fa-sharp-thin-100.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-thin-100.woff2?v=a33433da");
 }
 .fast {
   --fa-family: var(--fa-family-sharp);
@@ -19171,10 +19633,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
 .fa-utility-fill,
 .fa-whiteboard,
 .fa {
-  --_fa-family: var(
-      --fa-family,
-      var(--fa-style-family, 'Font Awesome 7 Pro')
-  );
+  --_fa-family: var(--fa-family, var(--fa-style-family, 'Font Awesome 7 Pro'));
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   display: var(--fa-display, inline-block);
@@ -19190,22 +19649,170 @@ iframe[src*=issuu], iframe[src*=prezi] {
   width: var(--fa-width, 1.25em);
 }
 
-:is(.fas, .fass, .far, .fasr, .fal, .fasl, .fat, .fast, .fad, .fadr, .fadl, .fadt, .fasds, .fasdr, .fasdl, .fasdt, .fab, .faslr, .faslpr, .fawsb, .fatl, .fans, .fands, .faes, .fagt, .fajr, .fajfr, .fajdr, .facr, .fausb, .faudsb, .faufsb, .fa-solid, .fa-semibold, .fa-regular, .fa-light, .fa-thin, .fa-brands, .fa-classic, .fa-duotone, .fa-sharp, .fa-sharp-duotone, .fa-chisel, .fa-etch, .fa-graphite, .fa-jelly, .fa-jelly-duo, .fa-jelly-fill, .fa-notdog, .fa-notdog-duo, .fa-slab, .fa-slab-press, .fa-thumbprint, .fa-utility, .fa-utility-duo, .fa-utility-fill, .fa-whiteboard, .fa)::before {
+:is(.fas,
+.fass,
+.far,
+.fasr,
+.fal,
+.fasl,
+.fat,
+.fast,
+.fad,
+.fadr,
+.fadl,
+.fadt,
+.fasds,
+.fasdr,
+.fasdl,
+.fasdt,
+.fab,
+.faslr,
+.faslpr,
+.fawsb,
+.fatl,
+.fans,
+.fands,
+.faes,
+.fagt,
+.fajr,
+.fajfr,
+.fajdr,
+.facr,
+.fausb,
+.faudsb,
+.faufsb,
+.fa-solid,
+.fa-semibold,
+.fa-regular,
+.fa-light,
+.fa-thin,
+.fa-brands,
+.fa-classic,
+.fa-duotone,
+.fa-sharp,
+.fa-sharp-duotone,
+.fa-chisel,
+.fa-etch,
+.fa-graphite,
+.fa-jelly,
+.fa-jelly-duo,
+.fa-jelly-fill,
+.fa-notdog,
+.fa-notdog-duo,
+.fa-slab,
+.fa-slab-press,
+.fa-thumbprint,
+.fa-utility,
+.fa-utility-duo,
+.fa-utility-fill,
+.fa-whiteboard,
+.fa)::before {
   content: var(--fa)/"";
 }
 
 @supports not (content: ""/"") {
-  :is(.fas, .fass, .far, .fasr, .fal, .fasl, .fat, .fast, .fad, .fadr, .fadl, .fadt, .fasds, .fasdr, .fasdl, .fasdt, .fab, .faslr, .faslpr, .fawsb, .fatl, .fans, .fands, .faes, .fagt, .fajr, .fajfr, .fajdr, .facr, .fausb, .faudsb, .faufsb, .fa-solid, .fa-semibold, .fa-regular, .fa-light, .fa-thin, .fa-brands, .fa-classic, .fa-duotone, .fa-sharp, .fa-sharp-duotone, .fa-chisel, .fa-etch, .fa-graphite, .fa-jelly, .fa-jelly-duo, .fa-jelly-fill, .fa-notdog, .fa-notdog-duo, .fa-slab, .fa-slab-press, .fa-thumbprint, .fa-utility, .fa-utility-duo, .fa-utility-fill, .fa-whiteboard, .fa)::before {
+  :is(.fas,
+  .fass,
+  .far,
+  .fasr,
+  .fal,
+  .fasl,
+  .fat,
+  .fast,
+  .fad,
+  .fadr,
+  .fadl,
+  .fadt,
+  .fasds,
+  .fasdr,
+  .fasdl,
+  .fasdt,
+  .fab,
+  .faslr,
+  .faslpr,
+  .fawsb,
+  .fatl,
+  .fans,
+  .fands,
+  .faes,
+  .fagt,
+  .fajr,
+  .fajfr,
+  .fajdr,
+  .facr,
+  .fausb,
+  .faudsb,
+  .faufsb,
+  .fa-solid,
+  .fa-semibold,
+  .fa-regular,
+  .fa-light,
+  .fa-thin,
+  .fa-brands,
+  .fa-classic,
+  .fa-duotone,
+  .fa-sharp,
+  .fa-sharp-duotone,
+  .fa-chisel,
+  .fa-etch,
+  .fa-graphite,
+  .fa-jelly,
+  .fa-jelly-duo,
+  .fa-jelly-fill,
+  .fa-notdog,
+  .fa-notdog-duo,
+  .fa-slab,
+  .fa-slab-press,
+  .fa-thumbprint,
+  .fa-utility,
+  .fa-utility-duo,
+  .fa-utility-fill,
+  .fa-whiteboard,
+  .fa)::before {
     content: var(--fa);
   }
 }
-:is(.fad, .fa-duotone, .fadr, .fadl, .fadt, .fasds, .fa-sharp-duotone, .fasdr, .fasdl, .fasdt, .fatl, .fa-thumbprint, .fands, .fa-notdog-duo, .fajdr, .fa-jelly-duo, .faudsb, .fa-utility-duo)::after {
+:is(.fad,
+.fa-duotone,
+.fadr,
+.fadl,
+.fadt,
+.fasds,
+.fa-sharp-duotone,
+.fasdr,
+.fasdl,
+.fasdt,
+.fatl,
+.fa-thumbprint,
+.fands,
+.fa-notdog-duo,
+.fajdr,
+.fa-jelly-duo,
+.faudsb,
+.fa-utility-duo)::after {
   content: var(--fa)/"";
   font-feature-settings: "ss01";
 }
 
 @supports not (content: ""/"") {
-  :is(.fad, .fa-duotone, .fadr, .fadl, .fadt, .fasds, .fa-sharp-duotone, .fasdr, .fasdl, .fasdt, .fatl, .fa-thumbprint, .fands, .fa-notdog-duo, .fajdr, .fa-jelly-duo, .faudsb, .fa-utility-duo)::after {
+  :is(.fad,
+  .fa-duotone,
+  .fadr,
+  .fadl,
+  .fadt,
+  .fasds,
+  .fa-sharp-duotone,
+  .fasdr,
+  .fasdl,
+  .fasdt,
+  .fatl,
+  .fa-thumbprint,
+  .fands,
+  .fa-notdog-duo,
+  .fajdr,
+  .fa-jelly-duo,
+  .faudsb,
+  .fa-utility-duo)::after {
     content: var(--fa);
   }
 }
@@ -20428,11 +21035,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-brands: 'Font Awesome 7 Brands';
-  --fa-font-brands: normal 400 1em/1
-      var(--fa-family-brands);
+  --fa-font-brands: normal 400 1em/1 var(--fa-family-brands);
 }
 
 @font-face {
@@ -20440,7 +21045,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-brands-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-brands-400.woff2?v=a33433da");
 }
 .fab,
 .fa-brands,
@@ -20550,15 +21155,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-duotone: 'Font Awesome 7 Duotone';
-  --fa-font-duotone: normal 900 1em/1
-      var(--fa-family-duotone);
+  --fa-font-duotone: normal 900 1em/1 var(--fa-family-duotone);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-duotone: var(
-      --fa-family-duotone
-  );
+  --fa-style-family-duotone: var(--fa-family-duotone);
 }
 
 @font-face {
@@ -20566,7 +21167,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-duotone-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-duotone-900.woff2?v=a33433da");
 }
 .fad,
 .fa-duotone {
@@ -20617,15 +21218,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-solid: normal 900 1em/1
-      var(--fa-family-classic);
+  --fa-font-solid: normal 900 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -20633,7 +21230,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-solid-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-solid-900.woff2?v=a33433da");
 }
 .fas {
   --fa-family: var(--fa-family-classic);
@@ -20653,15 +21250,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-regular: normal 400 1em/1
-      var(--fa-family-classic);
+  --fa-font-regular: normal 400 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -20669,7 +21262,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-regular-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-regular-400.woff2?v=a33433da");
 }
 .far {
   --fa-family: var(--fa-family-classic);
@@ -20689,15 +21282,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-light: normal 300 1em/1
-      var(--fa-family-classic);
+  --fa-font-light: normal 300 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -20705,7 +21294,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 300;
   font-display: block;
-  src: url("../fonts/fa-light-300.woff2?v=3154f1cf");
+  src: url("../fonts/fa-light-300.woff2?v=a33433da");
 }
 .fal {
   --fa-family: var(--fa-family-classic);
@@ -20725,15 +21314,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-thin: normal 100 1em/1
-      var(--fa-family-classic);
+  --fa-font-thin: normal 100 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -20741,7 +21326,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 100;
   font-display: block;
-  src: url("../fonts/fa-thin-100.woff2?v=3154f1cf");
+  src: url("../fonts/fa-thin-100.woff2?v=a33433da");
 }
 .fat {
   --fa-family: var(--fa-family-classic);
@@ -20761,11 +21346,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-solid: normal 900 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-solid: normal 900 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -20775,7 +21358,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-sharp-solid-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-solid-900.woff2?v=a33433da");
 }
 .fass {
   --fa-family: var(--fa-family-sharp);
@@ -20795,11 +21378,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-regular: normal 400 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-regular: normal 400 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -20809,7 +21390,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-sharp-regular-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-regular-400.woff2?v=a33433da");
 }
 .fasr {
   --fa-family: var(--fa-family-sharp);
@@ -20829,11 +21410,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-light: normal 300 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-light: normal 300 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -20843,7 +21422,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 300;
   font-display: block;
-  src: url("../fonts/fa-sharp-light-300.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-light-300.woff2?v=a33433da");
 }
 .fasl {
   --fa-family: var(--fa-family-sharp);
@@ -20863,11 +21442,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-thin: normal 100 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-thin: normal 100 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -20877,7 +21454,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 100;
   font-display: block;
-  src: url("../fonts/fa-sharp-thin-100.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-thin-100.woff2?v=a33433da");
 }
 .fast {
   --fa-family: var(--fa-family-sharp);
@@ -24038,10 +24615,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
 .fa-utility-fill,
 .fa-whiteboard,
 .fa {
-  --_fa-family: var(
-      --fa-family,
-      var(--fa-style-family, 'Font Awesome 7 Pro')
-  );
+  --_fa-family: var(--fa-family, var(--fa-style-family, 'Font Awesome 7 Pro'));
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   display: var(--fa-display, inline-block);
@@ -24057,22 +24631,170 @@ iframe[src*=issuu], iframe[src*=prezi] {
   width: var(--fa-width, 1.25em);
 }
 
-:is(.fas, .fass, .far, .fasr, .fal, .fasl, .fat, .fast, .fad, .fadr, .fadl, .fadt, .fasds, .fasdr, .fasdl, .fasdt, .fab, .faslr, .faslpr, .fawsb, .fatl, .fans, .fands, .faes, .fagt, .fajr, .fajfr, .fajdr, .facr, .fausb, .faudsb, .faufsb, .fa-solid, .fa-semibold, .fa-regular, .fa-light, .fa-thin, .fa-brands, .fa-classic, .fa-duotone, .fa-sharp, .fa-sharp-duotone, .fa-chisel, .fa-etch, .fa-graphite, .fa-jelly, .fa-jelly-duo, .fa-jelly-fill, .fa-notdog, .fa-notdog-duo, .fa-slab, .fa-slab-press, .fa-thumbprint, .fa-utility, .fa-utility-duo, .fa-utility-fill, .fa-whiteboard, .fa)::before {
+:is(.fas,
+.fass,
+.far,
+.fasr,
+.fal,
+.fasl,
+.fat,
+.fast,
+.fad,
+.fadr,
+.fadl,
+.fadt,
+.fasds,
+.fasdr,
+.fasdl,
+.fasdt,
+.fab,
+.faslr,
+.faslpr,
+.fawsb,
+.fatl,
+.fans,
+.fands,
+.faes,
+.fagt,
+.fajr,
+.fajfr,
+.fajdr,
+.facr,
+.fausb,
+.faudsb,
+.faufsb,
+.fa-solid,
+.fa-semibold,
+.fa-regular,
+.fa-light,
+.fa-thin,
+.fa-brands,
+.fa-classic,
+.fa-duotone,
+.fa-sharp,
+.fa-sharp-duotone,
+.fa-chisel,
+.fa-etch,
+.fa-graphite,
+.fa-jelly,
+.fa-jelly-duo,
+.fa-jelly-fill,
+.fa-notdog,
+.fa-notdog-duo,
+.fa-slab,
+.fa-slab-press,
+.fa-thumbprint,
+.fa-utility,
+.fa-utility-duo,
+.fa-utility-fill,
+.fa-whiteboard,
+.fa)::before {
   content: var(--fa)/"";
 }
 
 @supports not (content: ""/"") {
-  :is(.fas, .fass, .far, .fasr, .fal, .fasl, .fat, .fast, .fad, .fadr, .fadl, .fadt, .fasds, .fasdr, .fasdl, .fasdt, .fab, .faslr, .faslpr, .fawsb, .fatl, .fans, .fands, .faes, .fagt, .fajr, .fajfr, .fajdr, .facr, .fausb, .faudsb, .faufsb, .fa-solid, .fa-semibold, .fa-regular, .fa-light, .fa-thin, .fa-brands, .fa-classic, .fa-duotone, .fa-sharp, .fa-sharp-duotone, .fa-chisel, .fa-etch, .fa-graphite, .fa-jelly, .fa-jelly-duo, .fa-jelly-fill, .fa-notdog, .fa-notdog-duo, .fa-slab, .fa-slab-press, .fa-thumbprint, .fa-utility, .fa-utility-duo, .fa-utility-fill, .fa-whiteboard, .fa)::before {
+  :is(.fas,
+  .fass,
+  .far,
+  .fasr,
+  .fal,
+  .fasl,
+  .fat,
+  .fast,
+  .fad,
+  .fadr,
+  .fadl,
+  .fadt,
+  .fasds,
+  .fasdr,
+  .fasdl,
+  .fasdt,
+  .fab,
+  .faslr,
+  .faslpr,
+  .fawsb,
+  .fatl,
+  .fans,
+  .fands,
+  .faes,
+  .fagt,
+  .fajr,
+  .fajfr,
+  .fajdr,
+  .facr,
+  .fausb,
+  .faudsb,
+  .faufsb,
+  .fa-solid,
+  .fa-semibold,
+  .fa-regular,
+  .fa-light,
+  .fa-thin,
+  .fa-brands,
+  .fa-classic,
+  .fa-duotone,
+  .fa-sharp,
+  .fa-sharp-duotone,
+  .fa-chisel,
+  .fa-etch,
+  .fa-graphite,
+  .fa-jelly,
+  .fa-jelly-duo,
+  .fa-jelly-fill,
+  .fa-notdog,
+  .fa-notdog-duo,
+  .fa-slab,
+  .fa-slab-press,
+  .fa-thumbprint,
+  .fa-utility,
+  .fa-utility-duo,
+  .fa-utility-fill,
+  .fa-whiteboard,
+  .fa)::before {
     content: var(--fa);
   }
 }
-:is(.fad, .fa-duotone, .fadr, .fadl, .fadt, .fasds, .fa-sharp-duotone, .fasdr, .fasdl, .fasdt, .fatl, .fa-thumbprint, .fands, .fa-notdog-duo, .fajdr, .fa-jelly-duo, .faudsb, .fa-utility-duo)::after {
+:is(.fad,
+.fa-duotone,
+.fadr,
+.fadl,
+.fadt,
+.fasds,
+.fa-sharp-duotone,
+.fasdr,
+.fasdl,
+.fasdt,
+.fatl,
+.fa-thumbprint,
+.fands,
+.fa-notdog-duo,
+.fajdr,
+.fa-jelly-duo,
+.faudsb,
+.fa-utility-duo)::after {
   content: var(--fa)/"";
   font-feature-settings: "ss01";
 }
 
 @supports not (content: ""/"") {
-  :is(.fad, .fa-duotone, .fadr, .fadl, .fadt, .fasds, .fa-sharp-duotone, .fasdr, .fasdl, .fasdt, .fatl, .fa-thumbprint, .fands, .fa-notdog-duo, .fajdr, .fa-jelly-duo, .faudsb, .fa-utility-duo)::after {
+  :is(.fad,
+  .fa-duotone,
+  .fadr,
+  .fadl,
+  .fadt,
+  .fasds,
+  .fa-sharp-duotone,
+  .fasdr,
+  .fasdl,
+  .fasdt,
+  .fatl,
+  .fa-thumbprint,
+  .fands,
+  .fa-notdog-duo,
+  .fajdr,
+  .fa-jelly-duo,
+  .faudsb,
+  .fa-utility-duo)::after {
     content: var(--fa);
   }
 }
@@ -25295,11 +26017,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-brands: 'Font Awesome 7 Brands';
-  --fa-font-brands: normal 400 1em/1
-      var(--fa-family-brands);
+  --fa-font-brands: normal 400 1em/1 var(--fa-family-brands);
 }
 
 @font-face {
@@ -25307,7 +26027,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-brands-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-brands-400.woff2?v=a33433da");
 }
 .fab,
 .fa-brands,
@@ -25417,15 +26137,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-duotone: 'Font Awesome 7 Duotone';
-  --fa-font-duotone: normal 900 1em/1
-      var(--fa-family-duotone);
+  --fa-font-duotone: normal 900 1em/1 var(--fa-family-duotone);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-duotone: var(
-      --fa-family-duotone
-  );
+  --fa-style-family-duotone: var(--fa-family-duotone);
 }
 
 @font-face {
@@ -25433,7 +26149,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-duotone-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-duotone-900.woff2?v=a33433da");
 }
 .fad,
 .fa-duotone {
@@ -25484,15 +26200,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-solid: normal 900 1em/1
-      var(--fa-family-classic);
+  --fa-font-solid: normal 900 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -25500,7 +26212,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-solid-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-solid-900.woff2?v=a33433da");
 }
 .fas {
   --fa-family: var(--fa-family-classic);
@@ -25520,15 +26232,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-regular: normal 400 1em/1
-      var(--fa-family-classic);
+  --fa-font-regular: normal 400 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -25536,7 +26244,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-regular-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-regular-400.woff2?v=a33433da");
 }
 .far {
   --fa-family: var(--fa-family-classic);
@@ -25556,15 +26264,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-light: normal 300 1em/1
-      var(--fa-family-classic);
+  --fa-font-light: normal 300 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -25572,7 +26276,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 300;
   font-display: block;
-  src: url("../fonts/fa-light-300.woff2?v=3154f1cf");
+  src: url("../fonts/fa-light-300.woff2?v=a33433da");
 }
 .fal {
   --fa-family: var(--fa-family-classic);
@@ -25592,15 +26296,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-thin: normal 100 1em/1
-      var(--fa-family-classic);
+  --fa-font-thin: normal 100 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -25608,7 +26308,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 100;
   font-display: block;
-  src: url("../fonts/fa-thin-100.woff2?v=3154f1cf");
+  src: url("../fonts/fa-thin-100.woff2?v=a33433da");
 }
 .fat {
   --fa-family: var(--fa-family-classic);
@@ -25628,11 +26328,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-solid: normal 900 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-solid: normal 900 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -25642,7 +26340,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-sharp-solid-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-solid-900.woff2?v=a33433da");
 }
 .fass {
   --fa-family: var(--fa-family-sharp);
@@ -25662,11 +26360,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-regular: normal 400 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-regular: normal 400 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -25676,7 +26372,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-sharp-regular-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-regular-400.woff2?v=a33433da");
 }
 .fasr {
   --fa-family: var(--fa-family-sharp);
@@ -25696,11 +26392,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-light: normal 300 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-light: normal 300 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -25710,7 +26404,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 300;
   font-display: block;
-  src: url("../fonts/fa-sharp-light-300.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-light-300.woff2?v=a33433da");
 }
 .fasl {
   --fa-family: var(--fa-family-sharp);
@@ -25730,11 +26424,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-thin: normal 100 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-thin: normal 100 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -25744,7 +26436,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 100;
   font-display: block;
-  src: url("../fonts/fa-sharp-thin-100.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-thin-100.woff2?v=a33433da");
 }
 .fast {
   --fa-family: var(--fa-family-sharp);
@@ -27331,10 +28023,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
 .fa-utility-fill,
 .fa-whiteboard,
 .fa {
-  --_fa-family: var(
-      --fa-family,
-      var(--fa-style-family, 'Font Awesome 7 Pro')
-  );
+  --_fa-family: var(--fa-family, var(--fa-style-family, 'Font Awesome 7 Pro'));
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   display: var(--fa-display, inline-block);
@@ -27350,22 +28039,170 @@ iframe[src*=issuu], iframe[src*=prezi] {
   width: var(--fa-width, 1.25em);
 }
 
-:is(.fas, .fass, .far, .fasr, .fal, .fasl, .fat, .fast, .fad, .fadr, .fadl, .fadt, .fasds, .fasdr, .fasdl, .fasdt, .fab, .faslr, .faslpr, .fawsb, .fatl, .fans, .fands, .faes, .fagt, .fajr, .fajfr, .fajdr, .facr, .fausb, .faudsb, .faufsb, .fa-solid, .fa-semibold, .fa-regular, .fa-light, .fa-thin, .fa-brands, .fa-classic, .fa-duotone, .fa-sharp, .fa-sharp-duotone, .fa-chisel, .fa-etch, .fa-graphite, .fa-jelly, .fa-jelly-duo, .fa-jelly-fill, .fa-notdog, .fa-notdog-duo, .fa-slab, .fa-slab-press, .fa-thumbprint, .fa-utility, .fa-utility-duo, .fa-utility-fill, .fa-whiteboard, .fa)::before {
+:is(.fas,
+.fass,
+.far,
+.fasr,
+.fal,
+.fasl,
+.fat,
+.fast,
+.fad,
+.fadr,
+.fadl,
+.fadt,
+.fasds,
+.fasdr,
+.fasdl,
+.fasdt,
+.fab,
+.faslr,
+.faslpr,
+.fawsb,
+.fatl,
+.fans,
+.fands,
+.faes,
+.fagt,
+.fajr,
+.fajfr,
+.fajdr,
+.facr,
+.fausb,
+.faudsb,
+.faufsb,
+.fa-solid,
+.fa-semibold,
+.fa-regular,
+.fa-light,
+.fa-thin,
+.fa-brands,
+.fa-classic,
+.fa-duotone,
+.fa-sharp,
+.fa-sharp-duotone,
+.fa-chisel,
+.fa-etch,
+.fa-graphite,
+.fa-jelly,
+.fa-jelly-duo,
+.fa-jelly-fill,
+.fa-notdog,
+.fa-notdog-duo,
+.fa-slab,
+.fa-slab-press,
+.fa-thumbprint,
+.fa-utility,
+.fa-utility-duo,
+.fa-utility-fill,
+.fa-whiteboard,
+.fa)::before {
   content: var(--fa)/"";
 }
 
 @supports not (content: ""/"") {
-  :is(.fas, .fass, .far, .fasr, .fal, .fasl, .fat, .fast, .fad, .fadr, .fadl, .fadt, .fasds, .fasdr, .fasdl, .fasdt, .fab, .faslr, .faslpr, .fawsb, .fatl, .fans, .fands, .faes, .fagt, .fajr, .fajfr, .fajdr, .facr, .fausb, .faudsb, .faufsb, .fa-solid, .fa-semibold, .fa-regular, .fa-light, .fa-thin, .fa-brands, .fa-classic, .fa-duotone, .fa-sharp, .fa-sharp-duotone, .fa-chisel, .fa-etch, .fa-graphite, .fa-jelly, .fa-jelly-duo, .fa-jelly-fill, .fa-notdog, .fa-notdog-duo, .fa-slab, .fa-slab-press, .fa-thumbprint, .fa-utility, .fa-utility-duo, .fa-utility-fill, .fa-whiteboard, .fa)::before {
+  :is(.fas,
+  .fass,
+  .far,
+  .fasr,
+  .fal,
+  .fasl,
+  .fat,
+  .fast,
+  .fad,
+  .fadr,
+  .fadl,
+  .fadt,
+  .fasds,
+  .fasdr,
+  .fasdl,
+  .fasdt,
+  .fab,
+  .faslr,
+  .faslpr,
+  .fawsb,
+  .fatl,
+  .fans,
+  .fands,
+  .faes,
+  .fagt,
+  .fajr,
+  .fajfr,
+  .fajdr,
+  .facr,
+  .fausb,
+  .faudsb,
+  .faufsb,
+  .fa-solid,
+  .fa-semibold,
+  .fa-regular,
+  .fa-light,
+  .fa-thin,
+  .fa-brands,
+  .fa-classic,
+  .fa-duotone,
+  .fa-sharp,
+  .fa-sharp-duotone,
+  .fa-chisel,
+  .fa-etch,
+  .fa-graphite,
+  .fa-jelly,
+  .fa-jelly-duo,
+  .fa-jelly-fill,
+  .fa-notdog,
+  .fa-notdog-duo,
+  .fa-slab,
+  .fa-slab-press,
+  .fa-thumbprint,
+  .fa-utility,
+  .fa-utility-duo,
+  .fa-utility-fill,
+  .fa-whiteboard,
+  .fa)::before {
     content: var(--fa);
   }
 }
-:is(.fad, .fa-duotone, .fadr, .fadl, .fadt, .fasds, .fa-sharp-duotone, .fasdr, .fasdl, .fasdt, .fatl, .fa-thumbprint, .fands, .fa-notdog-duo, .fajdr, .fa-jelly-duo, .faudsb, .fa-utility-duo)::after {
+:is(.fad,
+.fa-duotone,
+.fadr,
+.fadl,
+.fadt,
+.fasds,
+.fa-sharp-duotone,
+.fasdr,
+.fasdl,
+.fasdt,
+.fatl,
+.fa-thumbprint,
+.fands,
+.fa-notdog-duo,
+.fajdr,
+.fa-jelly-duo,
+.faudsb,
+.fa-utility-duo)::after {
   content: var(--fa)/"";
   font-feature-settings: "ss01";
 }
 
 @supports not (content: ""/"") {
-  :is(.fad, .fa-duotone, .fadr, .fadl, .fadt, .fasds, .fa-sharp-duotone, .fasdr, .fasdl, .fasdt, .fatl, .fa-thumbprint, .fands, .fa-notdog-duo, .fajdr, .fa-jelly-duo, .faudsb, .fa-utility-duo)::after {
+  :is(.fad,
+  .fa-duotone,
+  .fadr,
+  .fadl,
+  .fadt,
+  .fasds,
+  .fa-sharp-duotone,
+  .fasdr,
+  .fasdl,
+  .fasdt,
+  .fatl,
+  .fa-thumbprint,
+  .fands,
+  .fa-notdog-duo,
+  .fajdr,
+  .fa-jelly-duo,
+  .faudsb,
+  .fa-utility-duo)::after {
     content: var(--fa);
   }
 }
@@ -28588,11 +29425,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-brands: 'Font Awesome 7 Brands';
-  --fa-font-brands: normal 400 1em/1
-      var(--fa-family-brands);
+  --fa-font-brands: normal 400 1em/1 var(--fa-family-brands);
 }
 
 @font-face {
@@ -28600,7 +29435,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-brands-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-brands-400.woff2?v=a33433da");
 }
 .fab,
 .fa-brands,
@@ -28710,15 +29545,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-duotone: 'Font Awesome 7 Duotone';
-  --fa-font-duotone: normal 900 1em/1
-      var(--fa-family-duotone);
+  --fa-font-duotone: normal 900 1em/1 var(--fa-family-duotone);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-duotone: var(
-      --fa-family-duotone
-  );
+  --fa-style-family-duotone: var(--fa-family-duotone);
 }
 
 @font-face {
@@ -28726,7 +29557,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-duotone-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-duotone-900.woff2?v=a33433da");
 }
 .fad,
 .fa-duotone {
@@ -28777,15 +29608,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-solid: normal 900 1em/1
-      var(--fa-family-classic);
+  --fa-font-solid: normal 900 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -28793,7 +29620,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-solid-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-solid-900.woff2?v=a33433da");
 }
 .fas {
   --fa-family: var(--fa-family-classic);
@@ -28813,15 +29640,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-regular: normal 400 1em/1
-      var(--fa-family-classic);
+  --fa-font-regular: normal 400 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -28829,7 +29652,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-regular-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-regular-400.woff2?v=a33433da");
 }
 .far {
   --fa-family: var(--fa-family-classic);
@@ -28849,15 +29672,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-light: normal 300 1em/1
-      var(--fa-family-classic);
+  --fa-font-light: normal 300 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -28865,7 +29684,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 300;
   font-display: block;
-  src: url("../fonts/fa-light-300.woff2?v=3154f1cf");
+  src: url("../fonts/fa-light-300.woff2?v=a33433da");
 }
 .fal {
   --fa-family: var(--fa-family-classic);
@@ -28885,15 +29704,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-thin: normal 100 1em/1
-      var(--fa-family-classic);
+  --fa-font-thin: normal 100 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -28901,7 +29716,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 100;
   font-display: block;
-  src: url("../fonts/fa-thin-100.woff2?v=3154f1cf");
+  src: url("../fonts/fa-thin-100.woff2?v=a33433da");
 }
 .fat {
   --fa-family: var(--fa-family-classic);
@@ -28921,11 +29736,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-solid: normal 900 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-solid: normal 900 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -28935,7 +29748,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-sharp-solid-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-solid-900.woff2?v=a33433da");
 }
 .fass {
   --fa-family: var(--fa-family-sharp);
@@ -28955,11 +29768,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-regular: normal 400 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-regular: normal 400 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -28969,7 +29780,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-sharp-regular-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-regular-400.woff2?v=a33433da");
 }
 .fasr {
   --fa-family: var(--fa-family-sharp);
@@ -28989,11 +29800,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-light: normal 300 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-light: normal 300 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -29003,7 +29812,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 300;
   font-display: block;
-  src: url("../fonts/fa-sharp-light-300.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-light-300.woff2?v=a33433da");
 }
 .fasl {
   --fa-family: var(--fa-family-sharp);
@@ -29023,11 +29832,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-thin: normal 100 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-thin: normal 100 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -29037,7 +29844,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 100;
   font-display: block;
-  src: url("../fonts/fa-sharp-thin-100.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-thin-100.woff2?v=a33433da");
 }
 .fast {
   --fa-family: var(--fa-family-sharp);
@@ -30595,10 +31402,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
 .fa-utility-fill,
 .fa-whiteboard,
 .fa {
-  --_fa-family: var(
-      --fa-family,
-      var(--fa-style-family, 'Font Awesome 7 Pro')
-  );
+  --_fa-family: var(--fa-family, var(--fa-style-family, 'Font Awesome 7 Pro'));
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   display: var(--fa-display, inline-block);
@@ -30614,22 +31418,170 @@ iframe[src*=issuu], iframe[src*=prezi] {
   width: var(--fa-width, 1.25em);
 }
 
-:is(.fas, .fass, .far, .fasr, .fal, .fasl, .fat, .fast, .fad, .fadr, .fadl, .fadt, .fasds, .fasdr, .fasdl, .fasdt, .fab, .faslr, .faslpr, .fawsb, .fatl, .fans, .fands, .faes, .fagt, .fajr, .fajfr, .fajdr, .facr, .fausb, .faudsb, .faufsb, .fa-solid, .fa-semibold, .fa-regular, .fa-light, .fa-thin, .fa-brands, .fa-classic, .fa-duotone, .fa-sharp, .fa-sharp-duotone, .fa-chisel, .fa-etch, .fa-graphite, .fa-jelly, .fa-jelly-duo, .fa-jelly-fill, .fa-notdog, .fa-notdog-duo, .fa-slab, .fa-slab-press, .fa-thumbprint, .fa-utility, .fa-utility-duo, .fa-utility-fill, .fa-whiteboard, .fa)::before {
+:is(.fas,
+.fass,
+.far,
+.fasr,
+.fal,
+.fasl,
+.fat,
+.fast,
+.fad,
+.fadr,
+.fadl,
+.fadt,
+.fasds,
+.fasdr,
+.fasdl,
+.fasdt,
+.fab,
+.faslr,
+.faslpr,
+.fawsb,
+.fatl,
+.fans,
+.fands,
+.faes,
+.fagt,
+.fajr,
+.fajfr,
+.fajdr,
+.facr,
+.fausb,
+.faudsb,
+.faufsb,
+.fa-solid,
+.fa-semibold,
+.fa-regular,
+.fa-light,
+.fa-thin,
+.fa-brands,
+.fa-classic,
+.fa-duotone,
+.fa-sharp,
+.fa-sharp-duotone,
+.fa-chisel,
+.fa-etch,
+.fa-graphite,
+.fa-jelly,
+.fa-jelly-duo,
+.fa-jelly-fill,
+.fa-notdog,
+.fa-notdog-duo,
+.fa-slab,
+.fa-slab-press,
+.fa-thumbprint,
+.fa-utility,
+.fa-utility-duo,
+.fa-utility-fill,
+.fa-whiteboard,
+.fa)::before {
   content: var(--fa)/"";
 }
 
 @supports not (content: ""/"") {
-  :is(.fas, .fass, .far, .fasr, .fal, .fasl, .fat, .fast, .fad, .fadr, .fadl, .fadt, .fasds, .fasdr, .fasdl, .fasdt, .fab, .faslr, .faslpr, .fawsb, .fatl, .fans, .fands, .faes, .fagt, .fajr, .fajfr, .fajdr, .facr, .fausb, .faudsb, .faufsb, .fa-solid, .fa-semibold, .fa-regular, .fa-light, .fa-thin, .fa-brands, .fa-classic, .fa-duotone, .fa-sharp, .fa-sharp-duotone, .fa-chisel, .fa-etch, .fa-graphite, .fa-jelly, .fa-jelly-duo, .fa-jelly-fill, .fa-notdog, .fa-notdog-duo, .fa-slab, .fa-slab-press, .fa-thumbprint, .fa-utility, .fa-utility-duo, .fa-utility-fill, .fa-whiteboard, .fa)::before {
+  :is(.fas,
+  .fass,
+  .far,
+  .fasr,
+  .fal,
+  .fasl,
+  .fat,
+  .fast,
+  .fad,
+  .fadr,
+  .fadl,
+  .fadt,
+  .fasds,
+  .fasdr,
+  .fasdl,
+  .fasdt,
+  .fab,
+  .faslr,
+  .faslpr,
+  .fawsb,
+  .fatl,
+  .fans,
+  .fands,
+  .faes,
+  .fagt,
+  .fajr,
+  .fajfr,
+  .fajdr,
+  .facr,
+  .fausb,
+  .faudsb,
+  .faufsb,
+  .fa-solid,
+  .fa-semibold,
+  .fa-regular,
+  .fa-light,
+  .fa-thin,
+  .fa-brands,
+  .fa-classic,
+  .fa-duotone,
+  .fa-sharp,
+  .fa-sharp-duotone,
+  .fa-chisel,
+  .fa-etch,
+  .fa-graphite,
+  .fa-jelly,
+  .fa-jelly-duo,
+  .fa-jelly-fill,
+  .fa-notdog,
+  .fa-notdog-duo,
+  .fa-slab,
+  .fa-slab-press,
+  .fa-thumbprint,
+  .fa-utility,
+  .fa-utility-duo,
+  .fa-utility-fill,
+  .fa-whiteboard,
+  .fa)::before {
     content: var(--fa);
   }
 }
-:is(.fad, .fa-duotone, .fadr, .fadl, .fadt, .fasds, .fa-sharp-duotone, .fasdr, .fasdl, .fasdt, .fatl, .fa-thumbprint, .fands, .fa-notdog-duo, .fajdr, .fa-jelly-duo, .faudsb, .fa-utility-duo)::after {
+:is(.fad,
+.fa-duotone,
+.fadr,
+.fadl,
+.fadt,
+.fasds,
+.fa-sharp-duotone,
+.fasdr,
+.fasdl,
+.fasdt,
+.fatl,
+.fa-thumbprint,
+.fands,
+.fa-notdog-duo,
+.fajdr,
+.fa-jelly-duo,
+.faudsb,
+.fa-utility-duo)::after {
   content: var(--fa)/"";
   font-feature-settings: "ss01";
 }
 
 @supports not (content: ""/"") {
-  :is(.fad, .fa-duotone, .fadr, .fadl, .fadt, .fasds, .fa-sharp-duotone, .fasdr, .fasdl, .fasdt, .fatl, .fa-thumbprint, .fands, .fa-notdog-duo, .fajdr, .fa-jelly-duo, .faudsb, .fa-utility-duo)::after {
+  :is(.fad,
+  .fa-duotone,
+  .fadr,
+  .fadl,
+  .fadt,
+  .fasds,
+  .fa-sharp-duotone,
+  .fasdr,
+  .fasdl,
+  .fasdt,
+  .fatl,
+  .fa-thumbprint,
+  .fands,
+  .fa-notdog-duo,
+  .fajdr,
+  .fa-jelly-duo,
+  .faudsb,
+  .fa-utility-duo)::after {
     content: var(--fa);
   }
 }
@@ -31852,11 +32804,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-brands: 'Font Awesome 7 Brands';
-  --fa-font-brands: normal 400 1em/1
-      var(--fa-family-brands);
+  --fa-font-brands: normal 400 1em/1 var(--fa-family-brands);
 }
 
 @font-face {
@@ -31864,7 +32814,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-brands-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-brands-400.woff2?v=a33433da");
 }
 .fab,
 .fa-brands,
@@ -31974,15 +32924,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-duotone: 'Font Awesome 7 Duotone';
-  --fa-font-duotone: normal 900 1em/1
-      var(--fa-family-duotone);
+  --fa-font-duotone: normal 900 1em/1 var(--fa-family-duotone);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-duotone: var(
-      --fa-family-duotone
-  );
+  --fa-style-family-duotone: var(--fa-family-duotone);
 }
 
 @font-face {
@@ -31990,7 +32936,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-duotone-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-duotone-900.woff2?v=a33433da");
 }
 .fad,
 .fa-duotone {
@@ -32041,15 +32987,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-solid: normal 900 1em/1
-      var(--fa-family-classic);
+  --fa-font-solid: normal 900 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -32057,7 +32999,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-solid-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-solid-900.woff2?v=a33433da");
 }
 .fas {
   --fa-family: var(--fa-family-classic);
@@ -32077,15 +33019,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-regular: normal 400 1em/1
-      var(--fa-family-classic);
+  --fa-font-regular: normal 400 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -32093,7 +33031,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-regular-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-regular-400.woff2?v=a33433da");
 }
 .far {
   --fa-family: var(--fa-family-classic);
@@ -32113,15 +33051,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-light: normal 300 1em/1
-      var(--fa-family-classic);
+  --fa-font-light: normal 300 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -32129,7 +33063,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 300;
   font-display: block;
-  src: url("../fonts/fa-light-300.woff2?v=3154f1cf");
+  src: url("../fonts/fa-light-300.woff2?v=a33433da");
 }
 .fal {
   --fa-family: var(--fa-family-classic);
@@ -32149,15 +33083,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-thin: normal 100 1em/1
-      var(--fa-family-classic);
+  --fa-font-thin: normal 100 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -32165,7 +33095,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 100;
   font-display: block;
-  src: url("../fonts/fa-thin-100.woff2?v=3154f1cf");
+  src: url("../fonts/fa-thin-100.woff2?v=a33433da");
 }
 .fat {
   --fa-family: var(--fa-family-classic);
@@ -32185,11 +33115,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-solid: normal 900 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-solid: normal 900 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -32199,7 +33127,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-sharp-solid-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-solid-900.woff2?v=a33433da");
 }
 .fass {
   --fa-family: var(--fa-family-sharp);
@@ -32219,11 +33147,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-regular: normal 400 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-regular: normal 400 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -32233,7 +33159,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-sharp-regular-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-regular-400.woff2?v=a33433da");
 }
 .fasr {
   --fa-family: var(--fa-family-sharp);
@@ -32253,11 +33179,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-light: normal 300 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-light: normal 300 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -32267,7 +33191,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 300;
   font-display: block;
-  src: url("../fonts/fa-sharp-light-300.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-light-300.woff2?v=a33433da");
 }
 .fasl {
   --fa-family: var(--fa-family-sharp);
@@ -32287,11 +33211,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-thin: normal 100 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-thin: normal 100 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -32301,7 +33223,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 100;
   font-display: block;
-  src: url("../fonts/fa-sharp-thin-100.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-thin-100.woff2?v=a33433da");
 }
 .fast {
   --fa-family: var(--fa-family-sharp);
@@ -33870,10 +34792,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
 .fa-utility-fill,
 .fa-whiteboard,
 .fa {
-  --_fa-family: var(
-      --fa-family,
-      var(--fa-style-family, 'Font Awesome 7 Pro')
-  );
+  --_fa-family: var(--fa-family, var(--fa-style-family, 'Font Awesome 7 Pro'));
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   display: var(--fa-display, inline-block);
@@ -33889,22 +34808,170 @@ iframe[src*=issuu], iframe[src*=prezi] {
   width: var(--fa-width, 1.25em);
 }
 
-:is(.fas, .fass, .far, .fasr, .fal, .fasl, .fat, .fast, .fad, .fadr, .fadl, .fadt, .fasds, .fasdr, .fasdl, .fasdt, .fab, .faslr, .faslpr, .fawsb, .fatl, .fans, .fands, .faes, .fagt, .fajr, .fajfr, .fajdr, .facr, .fausb, .faudsb, .faufsb, .fa-solid, .fa-semibold, .fa-regular, .fa-light, .fa-thin, .fa-brands, .fa-classic, .fa-duotone, .fa-sharp, .fa-sharp-duotone, .fa-chisel, .fa-etch, .fa-graphite, .fa-jelly, .fa-jelly-duo, .fa-jelly-fill, .fa-notdog, .fa-notdog-duo, .fa-slab, .fa-slab-press, .fa-thumbprint, .fa-utility, .fa-utility-duo, .fa-utility-fill, .fa-whiteboard, .fa)::before {
+:is(.fas,
+.fass,
+.far,
+.fasr,
+.fal,
+.fasl,
+.fat,
+.fast,
+.fad,
+.fadr,
+.fadl,
+.fadt,
+.fasds,
+.fasdr,
+.fasdl,
+.fasdt,
+.fab,
+.faslr,
+.faslpr,
+.fawsb,
+.fatl,
+.fans,
+.fands,
+.faes,
+.fagt,
+.fajr,
+.fajfr,
+.fajdr,
+.facr,
+.fausb,
+.faudsb,
+.faufsb,
+.fa-solid,
+.fa-semibold,
+.fa-regular,
+.fa-light,
+.fa-thin,
+.fa-brands,
+.fa-classic,
+.fa-duotone,
+.fa-sharp,
+.fa-sharp-duotone,
+.fa-chisel,
+.fa-etch,
+.fa-graphite,
+.fa-jelly,
+.fa-jelly-duo,
+.fa-jelly-fill,
+.fa-notdog,
+.fa-notdog-duo,
+.fa-slab,
+.fa-slab-press,
+.fa-thumbprint,
+.fa-utility,
+.fa-utility-duo,
+.fa-utility-fill,
+.fa-whiteboard,
+.fa)::before {
   content: var(--fa)/"";
 }
 
 @supports not (content: ""/"") {
-  :is(.fas, .fass, .far, .fasr, .fal, .fasl, .fat, .fast, .fad, .fadr, .fadl, .fadt, .fasds, .fasdr, .fasdl, .fasdt, .fab, .faslr, .faslpr, .fawsb, .fatl, .fans, .fands, .faes, .fagt, .fajr, .fajfr, .fajdr, .facr, .fausb, .faudsb, .faufsb, .fa-solid, .fa-semibold, .fa-regular, .fa-light, .fa-thin, .fa-brands, .fa-classic, .fa-duotone, .fa-sharp, .fa-sharp-duotone, .fa-chisel, .fa-etch, .fa-graphite, .fa-jelly, .fa-jelly-duo, .fa-jelly-fill, .fa-notdog, .fa-notdog-duo, .fa-slab, .fa-slab-press, .fa-thumbprint, .fa-utility, .fa-utility-duo, .fa-utility-fill, .fa-whiteboard, .fa)::before {
+  :is(.fas,
+  .fass,
+  .far,
+  .fasr,
+  .fal,
+  .fasl,
+  .fat,
+  .fast,
+  .fad,
+  .fadr,
+  .fadl,
+  .fadt,
+  .fasds,
+  .fasdr,
+  .fasdl,
+  .fasdt,
+  .fab,
+  .faslr,
+  .faslpr,
+  .fawsb,
+  .fatl,
+  .fans,
+  .fands,
+  .faes,
+  .fagt,
+  .fajr,
+  .fajfr,
+  .fajdr,
+  .facr,
+  .fausb,
+  .faudsb,
+  .faufsb,
+  .fa-solid,
+  .fa-semibold,
+  .fa-regular,
+  .fa-light,
+  .fa-thin,
+  .fa-brands,
+  .fa-classic,
+  .fa-duotone,
+  .fa-sharp,
+  .fa-sharp-duotone,
+  .fa-chisel,
+  .fa-etch,
+  .fa-graphite,
+  .fa-jelly,
+  .fa-jelly-duo,
+  .fa-jelly-fill,
+  .fa-notdog,
+  .fa-notdog-duo,
+  .fa-slab,
+  .fa-slab-press,
+  .fa-thumbprint,
+  .fa-utility,
+  .fa-utility-duo,
+  .fa-utility-fill,
+  .fa-whiteboard,
+  .fa)::before {
     content: var(--fa);
   }
 }
-:is(.fad, .fa-duotone, .fadr, .fadl, .fadt, .fasds, .fa-sharp-duotone, .fasdr, .fasdl, .fasdt, .fatl, .fa-thumbprint, .fands, .fa-notdog-duo, .fajdr, .fa-jelly-duo, .faudsb, .fa-utility-duo)::after {
+:is(.fad,
+.fa-duotone,
+.fadr,
+.fadl,
+.fadt,
+.fasds,
+.fa-sharp-duotone,
+.fasdr,
+.fasdl,
+.fasdt,
+.fatl,
+.fa-thumbprint,
+.fands,
+.fa-notdog-duo,
+.fajdr,
+.fa-jelly-duo,
+.faudsb,
+.fa-utility-duo)::after {
   content: var(--fa)/"";
   font-feature-settings: "ss01";
 }
 
 @supports not (content: ""/"") {
-  :is(.fad, .fa-duotone, .fadr, .fadl, .fadt, .fasds, .fa-sharp-duotone, .fasdr, .fasdl, .fasdt, .fatl, .fa-thumbprint, .fands, .fa-notdog-duo, .fajdr, .fa-jelly-duo, .faudsb, .fa-utility-duo)::after {
+  :is(.fad,
+  .fa-duotone,
+  .fadr,
+  .fadl,
+  .fadt,
+  .fasds,
+  .fa-sharp-duotone,
+  .fasdr,
+  .fasdl,
+  .fasdt,
+  .fatl,
+  .fa-thumbprint,
+  .fands,
+  .fa-notdog-duo,
+  .fajdr,
+  .fa-jelly-duo,
+  .faudsb,
+  .fa-utility-duo)::after {
     content: var(--fa);
   }
 }
@@ -35127,11 +36194,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-brands: 'Font Awesome 7 Brands';
-  --fa-font-brands: normal 400 1em/1
-      var(--fa-family-brands);
+  --fa-font-brands: normal 400 1em/1 var(--fa-family-brands);
 }
 
 @font-face {
@@ -35139,7 +36204,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-brands-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-brands-400.woff2?v=a33433da");
 }
 .fab,
 .fa-brands,
@@ -35249,15 +36314,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-duotone: 'Font Awesome 7 Duotone';
-  --fa-font-duotone: normal 900 1em/1
-      var(--fa-family-duotone);
+  --fa-font-duotone: normal 900 1em/1 var(--fa-family-duotone);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-duotone: var(
-      --fa-family-duotone
-  );
+  --fa-style-family-duotone: var(--fa-family-duotone);
 }
 
 @font-face {
@@ -35265,7 +36326,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-duotone-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-duotone-900.woff2?v=a33433da");
 }
 .fad,
 .fa-duotone {
@@ -35316,15 +36377,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-solid: normal 900 1em/1
-      var(--fa-family-classic);
+  --fa-font-solid: normal 900 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -35332,7 +36389,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-solid-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-solid-900.woff2?v=a33433da");
 }
 .fas {
   --fa-family: var(--fa-family-classic);
@@ -35352,15 +36409,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-regular: normal 400 1em/1
-      var(--fa-family-classic);
+  --fa-font-regular: normal 400 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -35368,7 +36421,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-regular-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-regular-400.woff2?v=a33433da");
 }
 .far {
   --fa-family: var(--fa-family-classic);
@@ -35388,15 +36441,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-light: normal 300 1em/1
-      var(--fa-family-classic);
+  --fa-font-light: normal 300 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -35404,7 +36453,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 300;
   font-display: block;
-  src: url("../fonts/fa-light-300.woff2?v=3154f1cf");
+  src: url("../fonts/fa-light-300.woff2?v=a33433da");
 }
 .fal {
   --fa-family: var(--fa-family-classic);
@@ -35424,15 +36473,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-thin: normal 100 1em/1
-      var(--fa-family-classic);
+  --fa-font-thin: normal 100 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -35440,7 +36485,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 100;
   font-display: block;
-  src: url("../fonts/fa-thin-100.woff2?v=3154f1cf");
+  src: url("../fonts/fa-thin-100.woff2?v=a33433da");
 }
 .fat {
   --fa-family: var(--fa-family-classic);
@@ -35460,11 +36505,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-solid: normal 900 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-solid: normal 900 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -35474,7 +36517,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-sharp-solid-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-solid-900.woff2?v=a33433da");
 }
 .fass {
   --fa-family: var(--fa-family-sharp);
@@ -35494,11 +36537,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-regular: normal 400 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-regular: normal 400 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -35508,7 +36549,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-sharp-regular-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-regular-400.woff2?v=a33433da");
 }
 .fasr {
   --fa-family: var(--fa-family-sharp);
@@ -35528,11 +36569,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-light: normal 300 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-light: normal 300 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -35542,7 +36581,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 300;
   font-display: block;
-  src: url("../fonts/fa-sharp-light-300.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-light-300.woff2?v=a33433da");
 }
 .fasl {
   --fa-family: var(--fa-family-sharp);
@@ -35562,11 +36601,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-thin: normal 100 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-thin: normal 100 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -35576,7 +36613,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 100;
   font-display: block;
-  src: url("../fonts/fa-sharp-thin-100.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-thin-100.woff2?v=a33433da");
 }
 .fast {
   --fa-family: var(--fa-family-sharp);
@@ -39860,10 +40897,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
 .fa-utility-fill,
 .fa-whiteboard,
 .fa {
-  --_fa-family: var(
-      --fa-family,
-      var(--fa-style-family, 'Font Awesome 7 Pro')
-  );
+  --_fa-family: var(--fa-family, var(--fa-style-family, 'Font Awesome 7 Pro'));
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   display: var(--fa-display, inline-block);
@@ -39879,22 +40913,170 @@ iframe[src*=issuu], iframe[src*=prezi] {
   width: var(--fa-width, 1.25em);
 }
 
-:is(.fas, .fass, .far, .fasr, .fal, .fasl, .fat, .fast, .fad, .fadr, .fadl, .fadt, .fasds, .fasdr, .fasdl, .fasdt, .fab, .faslr, .faslpr, .fawsb, .fatl, .fans, .fands, .faes, .fagt, .fajr, .fajfr, .fajdr, .facr, .fausb, .faudsb, .faufsb, .fa-solid, .fa-semibold, .fa-regular, .fa-light, .fa-thin, .fa-brands, .fa-classic, .fa-duotone, .fa-sharp, .fa-sharp-duotone, .fa-chisel, .fa-etch, .fa-graphite, .fa-jelly, .fa-jelly-duo, .fa-jelly-fill, .fa-notdog, .fa-notdog-duo, .fa-slab, .fa-slab-press, .fa-thumbprint, .fa-utility, .fa-utility-duo, .fa-utility-fill, .fa-whiteboard, .fa)::before {
+:is(.fas,
+.fass,
+.far,
+.fasr,
+.fal,
+.fasl,
+.fat,
+.fast,
+.fad,
+.fadr,
+.fadl,
+.fadt,
+.fasds,
+.fasdr,
+.fasdl,
+.fasdt,
+.fab,
+.faslr,
+.faslpr,
+.fawsb,
+.fatl,
+.fans,
+.fands,
+.faes,
+.fagt,
+.fajr,
+.fajfr,
+.fajdr,
+.facr,
+.fausb,
+.faudsb,
+.faufsb,
+.fa-solid,
+.fa-semibold,
+.fa-regular,
+.fa-light,
+.fa-thin,
+.fa-brands,
+.fa-classic,
+.fa-duotone,
+.fa-sharp,
+.fa-sharp-duotone,
+.fa-chisel,
+.fa-etch,
+.fa-graphite,
+.fa-jelly,
+.fa-jelly-duo,
+.fa-jelly-fill,
+.fa-notdog,
+.fa-notdog-duo,
+.fa-slab,
+.fa-slab-press,
+.fa-thumbprint,
+.fa-utility,
+.fa-utility-duo,
+.fa-utility-fill,
+.fa-whiteboard,
+.fa)::before {
   content: var(--fa)/"";
 }
 
 @supports not (content: ""/"") {
-  :is(.fas, .fass, .far, .fasr, .fal, .fasl, .fat, .fast, .fad, .fadr, .fadl, .fadt, .fasds, .fasdr, .fasdl, .fasdt, .fab, .faslr, .faslpr, .fawsb, .fatl, .fans, .fands, .faes, .fagt, .fajr, .fajfr, .fajdr, .facr, .fausb, .faudsb, .faufsb, .fa-solid, .fa-semibold, .fa-regular, .fa-light, .fa-thin, .fa-brands, .fa-classic, .fa-duotone, .fa-sharp, .fa-sharp-duotone, .fa-chisel, .fa-etch, .fa-graphite, .fa-jelly, .fa-jelly-duo, .fa-jelly-fill, .fa-notdog, .fa-notdog-duo, .fa-slab, .fa-slab-press, .fa-thumbprint, .fa-utility, .fa-utility-duo, .fa-utility-fill, .fa-whiteboard, .fa)::before {
+  :is(.fas,
+  .fass,
+  .far,
+  .fasr,
+  .fal,
+  .fasl,
+  .fat,
+  .fast,
+  .fad,
+  .fadr,
+  .fadl,
+  .fadt,
+  .fasds,
+  .fasdr,
+  .fasdl,
+  .fasdt,
+  .fab,
+  .faslr,
+  .faslpr,
+  .fawsb,
+  .fatl,
+  .fans,
+  .fands,
+  .faes,
+  .fagt,
+  .fajr,
+  .fajfr,
+  .fajdr,
+  .facr,
+  .fausb,
+  .faudsb,
+  .faufsb,
+  .fa-solid,
+  .fa-semibold,
+  .fa-regular,
+  .fa-light,
+  .fa-thin,
+  .fa-brands,
+  .fa-classic,
+  .fa-duotone,
+  .fa-sharp,
+  .fa-sharp-duotone,
+  .fa-chisel,
+  .fa-etch,
+  .fa-graphite,
+  .fa-jelly,
+  .fa-jelly-duo,
+  .fa-jelly-fill,
+  .fa-notdog,
+  .fa-notdog-duo,
+  .fa-slab,
+  .fa-slab-press,
+  .fa-thumbprint,
+  .fa-utility,
+  .fa-utility-duo,
+  .fa-utility-fill,
+  .fa-whiteboard,
+  .fa)::before {
     content: var(--fa);
   }
 }
-:is(.fad, .fa-duotone, .fadr, .fadl, .fadt, .fasds, .fa-sharp-duotone, .fasdr, .fasdl, .fasdt, .fatl, .fa-thumbprint, .fands, .fa-notdog-duo, .fajdr, .fa-jelly-duo, .faudsb, .fa-utility-duo)::after {
+:is(.fad,
+.fa-duotone,
+.fadr,
+.fadl,
+.fadt,
+.fasds,
+.fa-sharp-duotone,
+.fasdr,
+.fasdl,
+.fasdt,
+.fatl,
+.fa-thumbprint,
+.fands,
+.fa-notdog-duo,
+.fajdr,
+.fa-jelly-duo,
+.faudsb,
+.fa-utility-duo)::after {
   content: var(--fa)/"";
   font-feature-settings: "ss01";
 }
 
 @supports not (content: ""/"") {
-  :is(.fad, .fa-duotone, .fadr, .fadl, .fadt, .fasds, .fa-sharp-duotone, .fasdr, .fasdl, .fasdt, .fatl, .fa-thumbprint, .fands, .fa-notdog-duo, .fajdr, .fa-jelly-duo, .faudsb, .fa-utility-duo)::after {
+  :is(.fad,
+  .fa-duotone,
+  .fadr,
+  .fadl,
+  .fadt,
+  .fasds,
+  .fa-sharp-duotone,
+  .fasdr,
+  .fasdl,
+  .fasdt,
+  .fatl,
+  .fa-thumbprint,
+  .fands,
+  .fa-notdog-duo,
+  .fajdr,
+  .fa-jelly-duo,
+  .faudsb,
+  .fa-utility-duo)::after {
     content: var(--fa);
   }
 }
@@ -41117,11 +42299,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-brands: 'Font Awesome 7 Brands';
-  --fa-font-brands: normal 400 1em/1
-      var(--fa-family-brands);
+  --fa-font-brands: normal 400 1em/1 var(--fa-family-brands);
 }
 
 @font-face {
@@ -41129,7 +42309,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-brands-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-brands-400.woff2?v=a33433da");
 }
 .fab,
 .fa-brands,
@@ -41239,15 +42419,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-duotone: 'Font Awesome 7 Duotone';
-  --fa-font-duotone: normal 900 1em/1
-      var(--fa-family-duotone);
+  --fa-font-duotone: normal 900 1em/1 var(--fa-family-duotone);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-duotone: var(
-      --fa-family-duotone
-  );
+  --fa-style-family-duotone: var(--fa-family-duotone);
 }
 
 @font-face {
@@ -41255,7 +42431,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-duotone-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-duotone-900.woff2?v=a33433da");
 }
 .fad,
 .fa-duotone {
@@ -41306,15 +42482,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-solid: normal 900 1em/1
-      var(--fa-family-classic);
+  --fa-font-solid: normal 900 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -41322,7 +42494,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-solid-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-solid-900.woff2?v=a33433da");
 }
 .fas {
   --fa-family: var(--fa-family-classic);
@@ -41342,15 +42514,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-regular: normal 400 1em/1
-      var(--fa-family-classic);
+  --fa-font-regular: normal 400 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -41358,7 +42526,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-regular-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-regular-400.woff2?v=a33433da");
 }
 .far {
   --fa-family: var(--fa-family-classic);
@@ -41378,15 +42546,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-light: normal 300 1em/1
-      var(--fa-family-classic);
+  --fa-font-light: normal 300 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -41394,7 +42558,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 300;
   font-display: block;
-  src: url("../fonts/fa-light-300.woff2?v=3154f1cf");
+  src: url("../fonts/fa-light-300.woff2?v=a33433da");
 }
 .fal {
   --fa-family: var(--fa-family-classic);
@@ -41414,15 +42578,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-thin: normal 100 1em/1
-      var(--fa-family-classic);
+  --fa-font-thin: normal 100 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -41430,7 +42590,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 100;
   font-display: block;
-  src: url("../fonts/fa-thin-100.woff2?v=3154f1cf");
+  src: url("../fonts/fa-thin-100.woff2?v=a33433da");
 }
 .fat {
   --fa-family: var(--fa-family-classic);
@@ -41450,11 +42610,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-solid: normal 900 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-solid: normal 900 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -41464,7 +42622,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-sharp-solid-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-solid-900.woff2?v=a33433da");
 }
 .fass {
   --fa-family: var(--fa-family-sharp);
@@ -41484,11 +42642,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-regular: normal 400 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-regular: normal 400 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -41498,7 +42654,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-sharp-regular-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-regular-400.woff2?v=a33433da");
 }
 .fasr {
   --fa-family: var(--fa-family-sharp);
@@ -41518,11 +42674,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-light: normal 300 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-light: normal 300 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -41532,7 +42686,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 300;
   font-display: block;
-  src: url("../fonts/fa-sharp-light-300.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-light-300.woff2?v=a33433da");
 }
 .fasl {
   --fa-family: var(--fa-family-sharp);
@@ -41552,11 +42706,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-thin: normal 100 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-thin: normal 100 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -41566,7 +42718,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 100;
   font-display: block;
-  src: url("../fonts/fa-sharp-thin-100.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-thin-100.woff2?v=a33433da");
 }
 .fast {
   --fa-family: var(--fa-family-sharp);
@@ -47926,10 +49078,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
 .fa-utility-fill,
 .fa-whiteboard,
 .fa {
-  --_fa-family: var(
-      --fa-family,
-      var(--fa-style-family, 'Font Awesome 7 Pro')
-  );
+  --_fa-family: var(--fa-family, var(--fa-style-family, 'Font Awesome 7 Pro'));
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   display: var(--fa-display, inline-block);
@@ -47945,22 +49094,170 @@ iframe[src*=issuu], iframe[src*=prezi] {
   width: var(--fa-width, 1.25em);
 }
 
-:is(.fas, .fass, .far, .fasr, .fal, .fasl, .fat, .fast, .fad, .fadr, .fadl, .fadt, .fasds, .fasdr, .fasdl, .fasdt, .fab, .faslr, .faslpr, .fawsb, .fatl, .fans, .fands, .faes, .fagt, .fajr, .fajfr, .fajdr, .facr, .fausb, .faudsb, .faufsb, .fa-solid, .fa-semibold, .fa-regular, .fa-light, .fa-thin, .fa-brands, .fa-classic, .fa-duotone, .fa-sharp, .fa-sharp-duotone, .fa-chisel, .fa-etch, .fa-graphite, .fa-jelly, .fa-jelly-duo, .fa-jelly-fill, .fa-notdog, .fa-notdog-duo, .fa-slab, .fa-slab-press, .fa-thumbprint, .fa-utility, .fa-utility-duo, .fa-utility-fill, .fa-whiteboard, .fa)::before {
+:is(.fas,
+.fass,
+.far,
+.fasr,
+.fal,
+.fasl,
+.fat,
+.fast,
+.fad,
+.fadr,
+.fadl,
+.fadt,
+.fasds,
+.fasdr,
+.fasdl,
+.fasdt,
+.fab,
+.faslr,
+.faslpr,
+.fawsb,
+.fatl,
+.fans,
+.fands,
+.faes,
+.fagt,
+.fajr,
+.fajfr,
+.fajdr,
+.facr,
+.fausb,
+.faudsb,
+.faufsb,
+.fa-solid,
+.fa-semibold,
+.fa-regular,
+.fa-light,
+.fa-thin,
+.fa-brands,
+.fa-classic,
+.fa-duotone,
+.fa-sharp,
+.fa-sharp-duotone,
+.fa-chisel,
+.fa-etch,
+.fa-graphite,
+.fa-jelly,
+.fa-jelly-duo,
+.fa-jelly-fill,
+.fa-notdog,
+.fa-notdog-duo,
+.fa-slab,
+.fa-slab-press,
+.fa-thumbprint,
+.fa-utility,
+.fa-utility-duo,
+.fa-utility-fill,
+.fa-whiteboard,
+.fa)::before {
   content: var(--fa)/"";
 }
 
 @supports not (content: ""/"") {
-  :is(.fas, .fass, .far, .fasr, .fal, .fasl, .fat, .fast, .fad, .fadr, .fadl, .fadt, .fasds, .fasdr, .fasdl, .fasdt, .fab, .faslr, .faslpr, .fawsb, .fatl, .fans, .fands, .faes, .fagt, .fajr, .fajfr, .fajdr, .facr, .fausb, .faudsb, .faufsb, .fa-solid, .fa-semibold, .fa-regular, .fa-light, .fa-thin, .fa-brands, .fa-classic, .fa-duotone, .fa-sharp, .fa-sharp-duotone, .fa-chisel, .fa-etch, .fa-graphite, .fa-jelly, .fa-jelly-duo, .fa-jelly-fill, .fa-notdog, .fa-notdog-duo, .fa-slab, .fa-slab-press, .fa-thumbprint, .fa-utility, .fa-utility-duo, .fa-utility-fill, .fa-whiteboard, .fa)::before {
+  :is(.fas,
+  .fass,
+  .far,
+  .fasr,
+  .fal,
+  .fasl,
+  .fat,
+  .fast,
+  .fad,
+  .fadr,
+  .fadl,
+  .fadt,
+  .fasds,
+  .fasdr,
+  .fasdl,
+  .fasdt,
+  .fab,
+  .faslr,
+  .faslpr,
+  .fawsb,
+  .fatl,
+  .fans,
+  .fands,
+  .faes,
+  .fagt,
+  .fajr,
+  .fajfr,
+  .fajdr,
+  .facr,
+  .fausb,
+  .faudsb,
+  .faufsb,
+  .fa-solid,
+  .fa-semibold,
+  .fa-regular,
+  .fa-light,
+  .fa-thin,
+  .fa-brands,
+  .fa-classic,
+  .fa-duotone,
+  .fa-sharp,
+  .fa-sharp-duotone,
+  .fa-chisel,
+  .fa-etch,
+  .fa-graphite,
+  .fa-jelly,
+  .fa-jelly-duo,
+  .fa-jelly-fill,
+  .fa-notdog,
+  .fa-notdog-duo,
+  .fa-slab,
+  .fa-slab-press,
+  .fa-thumbprint,
+  .fa-utility,
+  .fa-utility-duo,
+  .fa-utility-fill,
+  .fa-whiteboard,
+  .fa)::before {
     content: var(--fa);
   }
 }
-:is(.fad, .fa-duotone, .fadr, .fadl, .fadt, .fasds, .fa-sharp-duotone, .fasdr, .fasdl, .fasdt, .fatl, .fa-thumbprint, .fands, .fa-notdog-duo, .fajdr, .fa-jelly-duo, .faudsb, .fa-utility-duo)::after {
+:is(.fad,
+.fa-duotone,
+.fadr,
+.fadl,
+.fadt,
+.fasds,
+.fa-sharp-duotone,
+.fasdr,
+.fasdl,
+.fasdt,
+.fatl,
+.fa-thumbprint,
+.fands,
+.fa-notdog-duo,
+.fajdr,
+.fa-jelly-duo,
+.faudsb,
+.fa-utility-duo)::after {
   content: var(--fa)/"";
   font-feature-settings: "ss01";
 }
 
 @supports not (content: ""/"") {
-  :is(.fad, .fa-duotone, .fadr, .fadl, .fadt, .fasds, .fa-sharp-duotone, .fasdr, .fasdl, .fasdt, .fatl, .fa-thumbprint, .fands, .fa-notdog-duo, .fajdr, .fa-jelly-duo, .faudsb, .fa-utility-duo)::after {
+  :is(.fad,
+  .fa-duotone,
+  .fadr,
+  .fadl,
+  .fadt,
+  .fasds,
+  .fa-sharp-duotone,
+  .fasdr,
+  .fasdl,
+  .fasdt,
+  .fatl,
+  .fa-thumbprint,
+  .fands,
+  .fa-notdog-duo,
+  .fajdr,
+  .fa-jelly-duo,
+  .faudsb,
+  .fa-utility-duo)::after {
     content: var(--fa);
   }
 }
@@ -49183,11 +50480,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-brands: 'Font Awesome 7 Brands';
-  --fa-font-brands: normal 400 1em/1
-      var(--fa-family-brands);
+  --fa-font-brands: normal 400 1em/1 var(--fa-family-brands);
 }
 
 @font-face {
@@ -49195,7 +50490,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-brands-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-brands-400.woff2?v=a33433da");
 }
 .fab,
 .fa-brands,
@@ -49305,15 +50600,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-duotone: 'Font Awesome 7 Duotone';
-  --fa-font-duotone: normal 900 1em/1
-      var(--fa-family-duotone);
+  --fa-font-duotone: normal 900 1em/1 var(--fa-family-duotone);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-duotone: var(
-      --fa-family-duotone
-  );
+  --fa-style-family-duotone: var(--fa-family-duotone);
 }
 
 @font-face {
@@ -49321,7 +50612,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-duotone-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-duotone-900.woff2?v=a33433da");
 }
 .fad,
 .fa-duotone {
@@ -49372,15 +50663,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-solid: normal 900 1em/1
-      var(--fa-family-classic);
+  --fa-font-solid: normal 900 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -49388,7 +50675,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-solid-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-solid-900.woff2?v=a33433da");
 }
 .fas {
   --fa-family: var(--fa-family-classic);
@@ -49408,15 +50695,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-regular: normal 400 1em/1
-      var(--fa-family-classic);
+  --fa-font-regular: normal 400 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -49424,7 +50707,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-regular-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-regular-400.woff2?v=a33433da");
 }
 .far {
   --fa-family: var(--fa-family-classic);
@@ -49444,15 +50727,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-light: normal 300 1em/1
-      var(--fa-family-classic);
+  --fa-font-light: normal 300 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -49460,7 +50739,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 300;
   font-display: block;
-  src: url("../fonts/fa-light-300.woff2?v=3154f1cf");
+  src: url("../fonts/fa-light-300.woff2?v=a33433da");
 }
 .fal {
   --fa-family: var(--fa-family-classic);
@@ -49480,15 +50759,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-thin: normal 100 1em/1
-      var(--fa-family-classic);
+  --fa-font-thin: normal 100 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -49496,7 +50771,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 100;
   font-display: block;
-  src: url("../fonts/fa-thin-100.woff2?v=3154f1cf");
+  src: url("../fonts/fa-thin-100.woff2?v=a33433da");
 }
 .fat {
   --fa-family: var(--fa-family-classic);
@@ -49516,11 +50791,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-solid: normal 900 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-solid: normal 900 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -49530,7 +50803,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-sharp-solid-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-solid-900.woff2?v=a33433da");
 }
 .fass {
   --fa-family: var(--fa-family-sharp);
@@ -49550,11 +50823,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-regular: normal 400 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-regular: normal 400 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -49564,7 +50835,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-sharp-regular-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-regular-400.woff2?v=a33433da");
 }
 .fasr {
   --fa-family: var(--fa-family-sharp);
@@ -49584,11 +50855,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-light: normal 300 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-light: normal 300 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -49598,7 +50867,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 300;
   font-display: block;
-  src: url("../fonts/fa-sharp-light-300.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-light-300.woff2?v=a33433da");
 }
 .fasl {
   --fa-family: var(--fa-family-sharp);
@@ -49618,11 +50887,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-thin: normal 100 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-thin: normal 100 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -49632,7 +50899,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 100;
   font-display: block;
-  src: url("../fonts/fa-sharp-thin-100.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-thin-100.woff2?v=a33433da");
 }
 .fast {
   --fa-family: var(--fa-family-sharp);
@@ -52715,10 +53982,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
 .fa-utility-fill,
 .fa-whiteboard,
 .fa {
-  --_fa-family: var(
-      --fa-family,
-      var(--fa-style-family, 'Font Awesome 7 Pro')
-  );
+  --_fa-family: var(--fa-family, var(--fa-style-family, 'Font Awesome 7 Pro'));
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   display: var(--fa-display, inline-block);
@@ -52734,22 +53998,170 @@ iframe[src*=issuu], iframe[src*=prezi] {
   width: var(--fa-width, 1.25em);
 }
 
-:is(.fas, .fass, .far, .fasr, .fal, .fasl, .fat, .fast, .fad, .fadr, .fadl, .fadt, .fasds, .fasdr, .fasdl, .fasdt, .fab, .faslr, .faslpr, .fawsb, .fatl, .fans, .fands, .faes, .fagt, .fajr, .fajfr, .fajdr, .facr, .fausb, .faudsb, .faufsb, .fa-solid, .fa-semibold, .fa-regular, .fa-light, .fa-thin, .fa-brands, .fa-classic, .fa-duotone, .fa-sharp, .fa-sharp-duotone, .fa-chisel, .fa-etch, .fa-graphite, .fa-jelly, .fa-jelly-duo, .fa-jelly-fill, .fa-notdog, .fa-notdog-duo, .fa-slab, .fa-slab-press, .fa-thumbprint, .fa-utility, .fa-utility-duo, .fa-utility-fill, .fa-whiteboard, .fa)::before {
+:is(.fas,
+.fass,
+.far,
+.fasr,
+.fal,
+.fasl,
+.fat,
+.fast,
+.fad,
+.fadr,
+.fadl,
+.fadt,
+.fasds,
+.fasdr,
+.fasdl,
+.fasdt,
+.fab,
+.faslr,
+.faslpr,
+.fawsb,
+.fatl,
+.fans,
+.fands,
+.faes,
+.fagt,
+.fajr,
+.fajfr,
+.fajdr,
+.facr,
+.fausb,
+.faudsb,
+.faufsb,
+.fa-solid,
+.fa-semibold,
+.fa-regular,
+.fa-light,
+.fa-thin,
+.fa-brands,
+.fa-classic,
+.fa-duotone,
+.fa-sharp,
+.fa-sharp-duotone,
+.fa-chisel,
+.fa-etch,
+.fa-graphite,
+.fa-jelly,
+.fa-jelly-duo,
+.fa-jelly-fill,
+.fa-notdog,
+.fa-notdog-duo,
+.fa-slab,
+.fa-slab-press,
+.fa-thumbprint,
+.fa-utility,
+.fa-utility-duo,
+.fa-utility-fill,
+.fa-whiteboard,
+.fa)::before {
   content: var(--fa)/"";
 }
 
 @supports not (content: ""/"") {
-  :is(.fas, .fass, .far, .fasr, .fal, .fasl, .fat, .fast, .fad, .fadr, .fadl, .fadt, .fasds, .fasdr, .fasdl, .fasdt, .fab, .faslr, .faslpr, .fawsb, .fatl, .fans, .fands, .faes, .fagt, .fajr, .fajfr, .fajdr, .facr, .fausb, .faudsb, .faufsb, .fa-solid, .fa-semibold, .fa-regular, .fa-light, .fa-thin, .fa-brands, .fa-classic, .fa-duotone, .fa-sharp, .fa-sharp-duotone, .fa-chisel, .fa-etch, .fa-graphite, .fa-jelly, .fa-jelly-duo, .fa-jelly-fill, .fa-notdog, .fa-notdog-duo, .fa-slab, .fa-slab-press, .fa-thumbprint, .fa-utility, .fa-utility-duo, .fa-utility-fill, .fa-whiteboard, .fa)::before {
+  :is(.fas,
+  .fass,
+  .far,
+  .fasr,
+  .fal,
+  .fasl,
+  .fat,
+  .fast,
+  .fad,
+  .fadr,
+  .fadl,
+  .fadt,
+  .fasds,
+  .fasdr,
+  .fasdl,
+  .fasdt,
+  .fab,
+  .faslr,
+  .faslpr,
+  .fawsb,
+  .fatl,
+  .fans,
+  .fands,
+  .faes,
+  .fagt,
+  .fajr,
+  .fajfr,
+  .fajdr,
+  .facr,
+  .fausb,
+  .faudsb,
+  .faufsb,
+  .fa-solid,
+  .fa-semibold,
+  .fa-regular,
+  .fa-light,
+  .fa-thin,
+  .fa-brands,
+  .fa-classic,
+  .fa-duotone,
+  .fa-sharp,
+  .fa-sharp-duotone,
+  .fa-chisel,
+  .fa-etch,
+  .fa-graphite,
+  .fa-jelly,
+  .fa-jelly-duo,
+  .fa-jelly-fill,
+  .fa-notdog,
+  .fa-notdog-duo,
+  .fa-slab,
+  .fa-slab-press,
+  .fa-thumbprint,
+  .fa-utility,
+  .fa-utility-duo,
+  .fa-utility-fill,
+  .fa-whiteboard,
+  .fa)::before {
     content: var(--fa);
   }
 }
-:is(.fad, .fa-duotone, .fadr, .fadl, .fadt, .fasds, .fa-sharp-duotone, .fasdr, .fasdl, .fasdt, .fatl, .fa-thumbprint, .fands, .fa-notdog-duo, .fajdr, .fa-jelly-duo, .faudsb, .fa-utility-duo)::after {
+:is(.fad,
+.fa-duotone,
+.fadr,
+.fadl,
+.fadt,
+.fasds,
+.fa-sharp-duotone,
+.fasdr,
+.fasdl,
+.fasdt,
+.fatl,
+.fa-thumbprint,
+.fands,
+.fa-notdog-duo,
+.fajdr,
+.fa-jelly-duo,
+.faudsb,
+.fa-utility-duo)::after {
   content: var(--fa)/"";
   font-feature-settings: "ss01";
 }
 
 @supports not (content: ""/"") {
-  :is(.fad, .fa-duotone, .fadr, .fadl, .fadt, .fasds, .fa-sharp-duotone, .fasdr, .fasdl, .fasdt, .fatl, .fa-thumbprint, .fands, .fa-notdog-duo, .fajdr, .fa-jelly-duo, .faudsb, .fa-utility-duo)::after {
+  :is(.fad,
+  .fa-duotone,
+  .fadr,
+  .fadl,
+  .fadt,
+  .fasds,
+  .fa-sharp-duotone,
+  .fasdr,
+  .fasdl,
+  .fasdt,
+  .fatl,
+  .fa-thumbprint,
+  .fands,
+  .fa-notdog-duo,
+  .fajdr,
+  .fa-jelly-duo,
+  .faudsb,
+  .fa-utility-duo)::after {
     content: var(--fa);
   }
 }
@@ -53972,11 +55384,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-brands: 'Font Awesome 7 Brands';
-  --fa-font-brands: normal 400 1em/1
-      var(--fa-family-brands);
+  --fa-font-brands: normal 400 1em/1 var(--fa-family-brands);
 }
 
 @font-face {
@@ -53984,7 +55394,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-brands-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-brands-400.woff2?v=a33433da");
 }
 .fab,
 .fa-brands,
@@ -54094,15 +55504,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-duotone: 'Font Awesome 7 Duotone';
-  --fa-font-duotone: normal 900 1em/1
-      var(--fa-family-duotone);
+  --fa-font-duotone: normal 900 1em/1 var(--fa-family-duotone);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-duotone: var(
-      --fa-family-duotone
-  );
+  --fa-style-family-duotone: var(--fa-family-duotone);
 }
 
 @font-face {
@@ -54110,7 +55516,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-duotone-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-duotone-900.woff2?v=a33433da");
 }
 .fad,
 .fa-duotone {
@@ -54161,15 +55567,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-solid: normal 900 1em/1
-      var(--fa-family-classic);
+  --fa-font-solid: normal 900 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -54177,7 +55579,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-solid-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-solid-900.woff2?v=a33433da");
 }
 .fas {
   --fa-family: var(--fa-family-classic);
@@ -54197,15 +55599,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-regular: normal 400 1em/1
-      var(--fa-family-classic);
+  --fa-font-regular: normal 400 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -54213,7 +55611,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-regular-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-regular-400.woff2?v=a33433da");
 }
 .far {
   --fa-family: var(--fa-family-classic);
@@ -54233,15 +55631,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-light: normal 300 1em/1
-      var(--fa-family-classic);
+  --fa-font-light: normal 300 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -54249,7 +55643,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 300;
   font-display: block;
-  src: url("../fonts/fa-light-300.woff2?v=3154f1cf");
+  src: url("../fonts/fa-light-300.woff2?v=a33433da");
 }
 .fal {
   --fa-family: var(--fa-family-classic);
@@ -54269,15 +55663,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-thin: normal 100 1em/1
-      var(--fa-family-classic);
+  --fa-font-thin: normal 100 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -54285,7 +55675,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 100;
   font-display: block;
-  src: url("../fonts/fa-thin-100.woff2?v=3154f1cf");
+  src: url("../fonts/fa-thin-100.woff2?v=a33433da");
 }
 .fat {
   --fa-family: var(--fa-family-classic);
@@ -54305,11 +55695,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-solid: normal 900 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-solid: normal 900 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -54319,7 +55707,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-sharp-solid-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-solid-900.woff2?v=a33433da");
 }
 .fass {
   --fa-family: var(--fa-family-sharp);
@@ -54339,11 +55727,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-regular: normal 400 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-regular: normal 400 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -54353,7 +55739,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-sharp-regular-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-regular-400.woff2?v=a33433da");
 }
 .fasr {
   --fa-family: var(--fa-family-sharp);
@@ -54373,11 +55759,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-light: normal 300 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-light: normal 300 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -54387,7 +55771,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 300;
   font-display: block;
-  src: url("../fonts/fa-sharp-light-300.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-light-300.woff2?v=a33433da");
 }
 .fasl {
   --fa-family: var(--fa-family-sharp);
@@ -54407,11 +55791,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-thin: normal 100 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-thin: normal 100 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -54421,7 +55803,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 100;
   font-display: block;
-  src: url("../fonts/fa-sharp-thin-100.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-thin-100.woff2?v=a33433da");
 }
 .fast {
   --fa-family: var(--fa-family-sharp);
@@ -57517,10 +58899,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
 .fa-utility-fill,
 .fa-whiteboard,
 .fa {
-  --_fa-family: var(
-      --fa-family,
-      var(--fa-style-family, 'Font Awesome 7 Pro')
-  );
+  --_fa-family: var(--fa-family, var(--fa-style-family, 'Font Awesome 7 Pro'));
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   display: var(--fa-display, inline-block);
@@ -57536,22 +58915,170 @@ iframe[src*=issuu], iframe[src*=prezi] {
   width: var(--fa-width, 1.25em);
 }
 
-:is(.fas, .fass, .far, .fasr, .fal, .fasl, .fat, .fast, .fad, .fadr, .fadl, .fadt, .fasds, .fasdr, .fasdl, .fasdt, .fab, .faslr, .faslpr, .fawsb, .fatl, .fans, .fands, .faes, .fagt, .fajr, .fajfr, .fajdr, .facr, .fausb, .faudsb, .faufsb, .fa-solid, .fa-semibold, .fa-regular, .fa-light, .fa-thin, .fa-brands, .fa-classic, .fa-duotone, .fa-sharp, .fa-sharp-duotone, .fa-chisel, .fa-etch, .fa-graphite, .fa-jelly, .fa-jelly-duo, .fa-jelly-fill, .fa-notdog, .fa-notdog-duo, .fa-slab, .fa-slab-press, .fa-thumbprint, .fa-utility, .fa-utility-duo, .fa-utility-fill, .fa-whiteboard, .fa)::before {
+:is(.fas,
+.fass,
+.far,
+.fasr,
+.fal,
+.fasl,
+.fat,
+.fast,
+.fad,
+.fadr,
+.fadl,
+.fadt,
+.fasds,
+.fasdr,
+.fasdl,
+.fasdt,
+.fab,
+.faslr,
+.faslpr,
+.fawsb,
+.fatl,
+.fans,
+.fands,
+.faes,
+.fagt,
+.fajr,
+.fajfr,
+.fajdr,
+.facr,
+.fausb,
+.faudsb,
+.faufsb,
+.fa-solid,
+.fa-semibold,
+.fa-regular,
+.fa-light,
+.fa-thin,
+.fa-brands,
+.fa-classic,
+.fa-duotone,
+.fa-sharp,
+.fa-sharp-duotone,
+.fa-chisel,
+.fa-etch,
+.fa-graphite,
+.fa-jelly,
+.fa-jelly-duo,
+.fa-jelly-fill,
+.fa-notdog,
+.fa-notdog-duo,
+.fa-slab,
+.fa-slab-press,
+.fa-thumbprint,
+.fa-utility,
+.fa-utility-duo,
+.fa-utility-fill,
+.fa-whiteboard,
+.fa)::before {
   content: var(--fa)/"";
 }
 
 @supports not (content: ""/"") {
-  :is(.fas, .fass, .far, .fasr, .fal, .fasl, .fat, .fast, .fad, .fadr, .fadl, .fadt, .fasds, .fasdr, .fasdl, .fasdt, .fab, .faslr, .faslpr, .fawsb, .fatl, .fans, .fands, .faes, .fagt, .fajr, .fajfr, .fajdr, .facr, .fausb, .faudsb, .faufsb, .fa-solid, .fa-semibold, .fa-regular, .fa-light, .fa-thin, .fa-brands, .fa-classic, .fa-duotone, .fa-sharp, .fa-sharp-duotone, .fa-chisel, .fa-etch, .fa-graphite, .fa-jelly, .fa-jelly-duo, .fa-jelly-fill, .fa-notdog, .fa-notdog-duo, .fa-slab, .fa-slab-press, .fa-thumbprint, .fa-utility, .fa-utility-duo, .fa-utility-fill, .fa-whiteboard, .fa)::before {
+  :is(.fas,
+  .fass,
+  .far,
+  .fasr,
+  .fal,
+  .fasl,
+  .fat,
+  .fast,
+  .fad,
+  .fadr,
+  .fadl,
+  .fadt,
+  .fasds,
+  .fasdr,
+  .fasdl,
+  .fasdt,
+  .fab,
+  .faslr,
+  .faslpr,
+  .fawsb,
+  .fatl,
+  .fans,
+  .fands,
+  .faes,
+  .fagt,
+  .fajr,
+  .fajfr,
+  .fajdr,
+  .facr,
+  .fausb,
+  .faudsb,
+  .faufsb,
+  .fa-solid,
+  .fa-semibold,
+  .fa-regular,
+  .fa-light,
+  .fa-thin,
+  .fa-brands,
+  .fa-classic,
+  .fa-duotone,
+  .fa-sharp,
+  .fa-sharp-duotone,
+  .fa-chisel,
+  .fa-etch,
+  .fa-graphite,
+  .fa-jelly,
+  .fa-jelly-duo,
+  .fa-jelly-fill,
+  .fa-notdog,
+  .fa-notdog-duo,
+  .fa-slab,
+  .fa-slab-press,
+  .fa-thumbprint,
+  .fa-utility,
+  .fa-utility-duo,
+  .fa-utility-fill,
+  .fa-whiteboard,
+  .fa)::before {
     content: var(--fa);
   }
 }
-:is(.fad, .fa-duotone, .fadr, .fadl, .fadt, .fasds, .fa-sharp-duotone, .fasdr, .fasdl, .fasdt, .fatl, .fa-thumbprint, .fands, .fa-notdog-duo, .fajdr, .fa-jelly-duo, .faudsb, .fa-utility-duo)::after {
+:is(.fad,
+.fa-duotone,
+.fadr,
+.fadl,
+.fadt,
+.fasds,
+.fa-sharp-duotone,
+.fasdr,
+.fasdl,
+.fasdt,
+.fatl,
+.fa-thumbprint,
+.fands,
+.fa-notdog-duo,
+.fajdr,
+.fa-jelly-duo,
+.faudsb,
+.fa-utility-duo)::after {
   content: var(--fa)/"";
   font-feature-settings: "ss01";
 }
 
 @supports not (content: ""/"") {
-  :is(.fad, .fa-duotone, .fadr, .fadl, .fadt, .fasds, .fa-sharp-duotone, .fasdr, .fasdl, .fasdt, .fatl, .fa-thumbprint, .fands, .fa-notdog-duo, .fajdr, .fa-jelly-duo, .faudsb, .fa-utility-duo)::after {
+  :is(.fad,
+  .fa-duotone,
+  .fadr,
+  .fadl,
+  .fadt,
+  .fasds,
+  .fa-sharp-duotone,
+  .fasdr,
+  .fasdl,
+  .fasdt,
+  .fatl,
+  .fa-thumbprint,
+  .fands,
+  .fa-notdog-duo,
+  .fajdr,
+  .fa-jelly-duo,
+  .faudsb,
+  .fa-utility-duo)::after {
     content: var(--fa);
   }
 }
@@ -58774,11 +60301,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-brands: 'Font Awesome 7 Brands';
-  --fa-font-brands: normal 400 1em/1
-      var(--fa-family-brands);
+  --fa-font-brands: normal 400 1em/1 var(--fa-family-brands);
 }
 
 @font-face {
@@ -58786,7 +60311,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-brands-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-brands-400.woff2?v=a33433da");
 }
 .fab,
 .fa-brands,
@@ -58896,15 +60421,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-duotone: 'Font Awesome 7 Duotone';
-  --fa-font-duotone: normal 900 1em/1
-      var(--fa-family-duotone);
+  --fa-font-duotone: normal 900 1em/1 var(--fa-family-duotone);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-duotone: var(
-      --fa-family-duotone
-  );
+  --fa-style-family-duotone: var(--fa-family-duotone);
 }
 
 @font-face {
@@ -58912,7 +60433,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-duotone-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-duotone-900.woff2?v=a33433da");
 }
 .fad,
 .fa-duotone {
@@ -58963,15 +60484,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-solid: normal 900 1em/1
-      var(--fa-family-classic);
+  --fa-font-solid: normal 900 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -58979,7 +60496,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-solid-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-solid-900.woff2?v=a33433da");
 }
 .fas {
   --fa-family: var(--fa-family-classic);
@@ -58999,15 +60516,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-regular: normal 400 1em/1
-      var(--fa-family-classic);
+  --fa-font-regular: normal 400 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -59015,7 +60528,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-regular-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-regular-400.woff2?v=a33433da");
 }
 .far {
   --fa-family: var(--fa-family-classic);
@@ -59035,15 +60548,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-light: normal 300 1em/1
-      var(--fa-family-classic);
+  --fa-font-light: normal 300 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -59051,7 +60560,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 300;
   font-display: block;
-  src: url("../fonts/fa-light-300.woff2?v=3154f1cf");
+  src: url("../fonts/fa-light-300.woff2?v=a33433da");
 }
 .fal {
   --fa-family: var(--fa-family-classic);
@@ -59071,15 +60580,11 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-classic: 'Font Awesome 7 Pro';
-  --fa-font-thin: normal 100 1em/1
-      var(--fa-family-classic);
+  --fa-font-thin: normal 100 1em/1 var(--fa-family-classic);
   /* deprecated: this older custom property will be removed next major release */
-  --fa-style-family-classic: var(
-      --fa-family-classic
-  );
+  --fa-style-family-classic: var(--fa-family-classic);
 }
 
 @font-face {
@@ -59087,7 +60592,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 100;
   font-display: block;
-  src: url("../fonts/fa-thin-100.woff2?v=3154f1cf");
+  src: url("../fonts/fa-thin-100.woff2?v=a33433da");
 }
 .fat {
   --fa-family: var(--fa-family-classic);
@@ -59107,11 +60612,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-solid: normal 900 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-solid: normal 900 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -59121,7 +60624,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa-sharp-solid-900.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-solid-900.woff2?v=a33433da");
 }
 .fass {
   --fa-family: var(--fa-family-sharp);
@@ -59141,11 +60644,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-regular: normal 400 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-regular: normal 400 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -59155,7 +60656,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa-sharp-regular-400.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-regular-400.woff2?v=a33433da");
 }
 .fasr {
   --fa-family: var(--fa-family-sharp);
@@ -59175,11 +60676,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-light: normal 300 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-light: normal 300 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -59189,7 +60688,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 300;
   font-display: block;
-  src: url("../fonts/fa-sharp-light-300.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-light-300.woff2?v=a33433da");
 }
 .fasl {
   --fa-family: var(--fa-family-sharp);
@@ -59209,11 +60708,9 @@ iframe[src*=issuu], iframe[src*=prezi] {
  * License - https://fontawesome.com/license (Commercial License)
  * Copyright 2026 Fonticons, Inc.
  */
-:root,
-:host {
+:root, :host {
   --fa-family-sharp: 'Font Awesome 7 Sharp';
-  --fa-font-sharp-thin: normal 100 1em/1
-      var(--fa-family-sharp);
+  --fa-font-sharp-thin: normal 100 1em/1 var(--fa-family-sharp);
   /* deprecated: this older custom property will be removed next major release */
   --fa-style-family-sharp: var(--fa-family-sharp);
 }
@@ -59223,7 +60720,7 @@ iframe[src*=issuu], iframe[src*=prezi] {
   font-style: normal;
   font-weight: 100;
   font-display: block;
-  src: url("../fonts/fa-sharp-thin-100.woff2?v=3154f1cf");
+  src: url("../fonts/fa-sharp-thin-100.woff2?v=a33433da");
 }
 .fast {
   --fa-family: var(--fa-family-sharp);
@@ -70729,10 +72226,7 @@ article .link-copy {
   display: flex;
 }
 .navigation--primary .navigation--primary__level1 .navigation__button:first-child:after {
-  --_fa-family: var(
-      --fa-family,
-      var(--fa-style-family, 'Font Awesome 7 Sharp')
-  );
+  --_fa-family: var(--fa-family, var(--fa-style-family, 'Font Awesome 7 Sharp'));
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   display: var(--fa-display, inline-block);
