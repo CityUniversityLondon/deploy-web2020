@@ -10710,246 +10710,6 @@ function initStickyCta(cta) {
 
 /***/ }),
 
-/***/ "./src/patterns/tabs/hideTabViaSelect.js":
-/*!***********************************************!*\
-  !*** ./src/patterns/tabs/hideTabViaSelect.js ***!
-  \***********************************************/
-/*! exports provided: default */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "default", function() { return hideTabViaSelect; });
-/* harmony import */ var core_js_modules_es_array_from_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! core-js/modules/es.array.from.js */ "./node_modules/core-js/modules/es.array.from.js");
-/* harmony import */ var core_js_modules_es_array_from_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_from_js__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var core_js_modules_es_string_iterator_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! core-js/modules/es.string.iterator.js */ "./node_modules/core-js/modules/es.string.iterator.js");
-/* harmony import */ var core_js_modules_es_string_iterator_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_string_iterator_js__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var core_js_modules_es_array_is_array_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! core-js/modules/es.array.is-array.js */ "./node_modules/core-js/modules/es.array.is-array.js");
-/* harmony import */ var core_js_modules_es_array_is_array_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_is_array_js__WEBPACK_IMPORTED_MODULE_2__);
-/* harmony import */ var core_js_modules_es_array_filter_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! core-js/modules/es.array.filter.js */ "./node_modules/core-js/modules/es.array.filter.js");
-/* harmony import */ var core_js_modules_es_array_filter_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_filter_js__WEBPACK_IMPORTED_MODULE_3__);
-/* harmony import */ var core_js_modules_es_object_to_string_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! core-js/modules/es.object.to-string.js */ "./node_modules/core-js/modules/es.object.to-string.js");
-/* harmony import */ var core_js_modules_es_object_to_string_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_object_to_string_js__WEBPACK_IMPORTED_MODULE_4__);
-/* harmony import */ var core_js_modules_es_array_iterator_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! core-js/modules/es.array.iterator.js */ "./node_modules/core-js/modules/es.array.iterator.js");
-/* harmony import */ var core_js_modules_es_array_iterator_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_iterator_js__WEBPACK_IMPORTED_MODULE_5__);
-/* harmony import */ var core_js_modules_es_set_js__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! core-js/modules/es.set.js */ "./node_modules/core-js/modules/es.set.js");
-/* harmony import */ var core_js_modules_es_set_js__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_set_js__WEBPACK_IMPORTED_MODULE_6__);
-/* harmony import */ var core_js_modules_web_dom_collections_iterator_js__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! core-js/modules/web.dom-collections.iterator.js */ "./node_modules/core-js/modules/web.dom-collections.iterator.js");
-/* harmony import */ var core_js_modules_web_dom_collections_iterator_js__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_web_dom_collections_iterator_js__WEBPACK_IMPORTED_MODULE_7__);
-/* harmony import */ var core_js_modules_es_array_map_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! core-js/modules/es.array.map.js */ "./node_modules/core-js/modules/es.array.map.js");
-/* harmony import */ var core_js_modules_es_array_map_js__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_map_js__WEBPACK_IMPORTED_MODULE_8__);
-/* harmony import */ var core_js_modules_es_array_for_each_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! core-js/modules/es.array.for-each.js */ "./node_modules/core-js/modules/es.array.for-each.js");
-/* harmony import */ var core_js_modules_es_array_for_each_js__WEBPACK_IMPORTED_MODULE_9___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_for_each_js__WEBPACK_IMPORTED_MODULE_9__);
-/* harmony import */ var core_js_modules_web_dom_collections_for_each_js__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! core-js/modules/web.dom-collections.for-each.js */ "./node_modules/core-js/modules/web.dom-collections.for-each.js");
-/* harmony import */ var core_js_modules_web_dom_collections_for_each_js__WEBPACK_IMPORTED_MODULE_10___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_web_dom_collections_for_each_js__WEBPACK_IMPORTED_MODULE_10__);
-/* harmony import */ var core_js_modules_es_array_some_js__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! core-js/modules/es.array.some.js */ "./node_modules/core-js/modules/es.array.some.js");
-/* harmony import */ var core_js_modules_es_array_some_js__WEBPACK_IMPORTED_MODULE_11___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_some_js__WEBPACK_IMPORTED_MODULE_11__);
-/* harmony import */ var core_js_modules_es_symbol_js__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! core-js/modules/es.symbol.js */ "./node_modules/core-js/modules/es.symbol.js");
-/* harmony import */ var core_js_modules_es_symbol_js__WEBPACK_IMPORTED_MODULE_12___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_symbol_js__WEBPACK_IMPORTED_MODULE_12__);
-/* harmony import */ var core_js_modules_es_symbol_iterator_js__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! core-js/modules/es.symbol.iterator.js */ "./node_modules/core-js/modules/es.symbol.iterator.js");
-/* harmony import */ var core_js_modules_es_symbol_iterator_js__WEBPACK_IMPORTED_MODULE_13___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_symbol_iterator_js__WEBPACK_IMPORTED_MODULE_13__);
-/* harmony import */ var core_js_modules_es_array_slice_js__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! core-js/modules/es.array.slice.js */ "./node_modules/core-js/modules/es.array.slice.js");
-/* harmony import */ var core_js_modules_es_array_slice_js__WEBPACK_IMPORTED_MODULE_14___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_slice_js__WEBPACK_IMPORTED_MODULE_14__);
-/* harmony import */ var core_js_modules_es_function_name_js__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! core-js/modules/es.function.name.js */ "./node_modules/core-js/modules/es.function.name.js");
-/* harmony import */ var core_js_modules_es_function_name_js__WEBPACK_IMPORTED_MODULE_15___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_function_name_js__WEBPACK_IMPORTED_MODULE_15__);
-/* harmony import */ var core_js_modules_es_regexp_exec_js__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! core-js/modules/es.regexp.exec.js */ "./node_modules/core-js/modules/es.regexp.exec.js");
-/* harmony import */ var core_js_modules_es_regexp_exec_js__WEBPACK_IMPORTED_MODULE_16___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_regexp_exec_js__WEBPACK_IMPORTED_MODULE_16__);
-/* harmony import */ var _tabs__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! ./tabs */ "./src/patterns/tabs/tabs.js");
-
-
-function _toConsumableArray(arr) { return _arrayWithoutHoles(arr) || _iterableToArray(arr) || _unsupportedIterableToArray(arr) || _nonIterableSpread(); }
-
-function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
-
-function _unsupportedIterableToArray(o, minLen) { if (!o) return; if (typeof o === "string") return _arrayLikeToArray(o, minLen); var n = Object.prototype.toString.call(o).slice(8, -1); if (n === "Object" && o.constructor) n = o.constructor.name; if (n === "Map" || n === "Set") return Array.from(o); if (n === "Arguments" || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n)) return _arrayLikeToArray(o, minLen); }
-
-function _iterableToArray(iter) { if (typeof Symbol !== "undefined" && iter[Symbol.iterator] != null || iter["@@iterator"] != null) return Array.from(iter); }
-
-function _arrayWithoutHoles(arr) { if (Array.isArray(arr)) return _arrayLikeToArray(arr); }
-
-function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len = arr.length; for (var i = 0, arr2 = new Array(len); i < len; i++) { arr2[i] = arr[i]; } return arr2; }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-/**
- * This a add on for course v26 tabs. To enable the ability to hide a tab when a select option is chosen,
- * the select element use the selected option to hide the corresponding tab via the data-hide-tab attribute.
- *
- * @module patterns/tabs/tabs
- * @author Web Development
- * @copyright City St George's, University of London 2018-2019
- */
-
-/**
- *
- * @param {Array} tabsList - An Array of HTML li from tabs links
- * @param {HTMLElement} tabs - An element with the tabs class
- * @returns
- */
-
-function hideTabViaSelect(tabsList, tabs) {
-  if (!tabs || !tabsList) return;
-  var selectValueToIgnore = 'Full time'; //Use this grouping value to skip hidden attribute being apply
-
-  var tabWrapper = tabs.parentElement;
-  var accordion = tabWrapper.querySelector('.accordion');
-  var accordionHeadings = accordion ? Array.from(accordion.querySelectorAll('.accordion__heading')) : [];
-  var tabLinks = tabs.querySelector('.tabs__links');
-  if (!tabLinks) return;
-  var selectLabelText = tabLinks.dataset.hideTabLabel || '';
-  var arrayOfFilterLI = Array.isArray(tabsList) ? tabsList.filter(function (element) {
-    return element && element.dataset && element.dataset.hideTabButton;
-  }) : [];
-
-  var arrayDataBtnName = _toConsumableArray(new Set(arrayOfFilterLI.map(function (el) {
-    return el.dataset.hideTabButton;
-  }).filter(Boolean)));
-
-  if (!arrayDataBtnName.length) return; //if there no select option then do not render
-
-  var firstTabBtn = tabs.querySelector('.tabs__links li:first-child button');
-  if (!firstTabBtn) return;
-  var KeyInfoClass = '.course-hero__left'; //Class name used to append key info module select
-  //Create wrapper and select input to be use within key info
-
-  var infoWrapper = document.createElement('div');
-  infoWrapper.classList.add('key-info__module-year-select__wrapper');
-  var infoLabel = document.createElement('label');
-  infoLabel.setAttribute('for', 'key-info__module-year-select');
-  infoLabel.textContent = selectLabelText;
-  infoWrapper.appendChild(infoLabel);
-  var infoSelect = document.createElement('select');
-  infoSelect.setAttribute('name', 'key-info__module-year-select');
-  infoSelect.setAttribute('id', 'key-info__module-year-select');
-  infoSelect.classList.add('course-v26__module-year-select', 'dropdown', 'dropdown--wide', 'dropdown--pill'); //create wrapper and select input for course structure
-
-  var wrapper = document.createElement('div');
-  wrapper.classList.add('dropdown__wrapper');
-  var label = document.createElement('label');
-  label.classList.add('dropdown__label');
-  label.setAttribute('for', 'module-year-select');
-  label.textContent = selectLabelText;
-  wrapper.appendChild(label);
-  var select = document.createElement('select');
-  select.setAttribute('name', 'module-year-select');
-  select.setAttribute('id', 'module-year-select');
-  select.classList.add('course-v26__module-year-select', 'dropdown', 'dropdown--pill'); //key Info option
-
-  var keyInfoOption = document.createElement('option');
-  keyInfoOption.textContent = 'Choose your study mode';
-  keyInfoOption.value = '';
-  keyInfoOption.disabled = true;
-  keyInfoOption.selected = true;
-  infoSelect.appendChild(keyInfoOption);
-  infoSelect.value = keyInfoOption.value;
-  var arrayOfSelects = [select, infoSelect];
-  arrayDataBtnName.forEach(function (value) {
-    arrayOfSelects.forEach(function (selectElement) {
-      var option = document.createElement('option');
-      option.value = value;
-      option.textContent = value;
-      selectElement.appendChild(option);
-    });
-  }); //event handler to hide and show tabs depending on value on all selects
-
-  arrayOfSelects.forEach(function (select) {
-    select.addEventListener('change', function (e) {
-      var target = e.target;
-      var currentActiveTab = tabs.querySelector('.tabs__links li button[aria-selected="true"]');
-      if (!target) return; //sync all selects to the same value when one select is changed
-
-      arrayOfSelects.forEach(function (otherSelect) {
-        if (otherSelect !== target) {
-          otherSelect.value = target.value;
-        }
-      });
-      var value = target.value; //reset tabs to default selection
-
-      arrayDataBtnName.forEach(function (el) {
-        if (el !== selectValueToIgnore) {
-          var tab = tabs.querySelector(".tabs__links li[data-hide-tab-button=\"".concat(el, "\"]"));
-
-          if (tab) {
-            tab.hidden = true;
-          }
-        }
-      });
-      var liBTN = tabs.querySelector(".tabs__links li[data-hide-tab-button=\"".concat(value, "\"]"));
-
-      if (!liBTN) {
-        if (currentActiveTab.parentElement.hidden) {
-          Object(_tabs__WEBPACK_IMPORTED_MODULE_17__["selectTabEvent"])(e, firstTabBtn);
-        }
-
-        return;
-      }
-
-      var btn = liBTN.querySelector('button');
-      if (!btn) return;
-      var removeCurrentValueFromArray = arrayDataBtnName.filter(function (el) {
-        return el !== value;
-      }); //Check if specify hidden tab is active
-
-      var anyBTNActive = removeCurrentValueFromArray.some(function (el) {
-        var tabButton = tabs.querySelector(".tabs__links li[data-hide-tab-button=\"".concat(el, "\"] button"));
-        if (!tabButton) return false;
-        return tabButton.getAttribute('aria-selected') === 'true';
-      });
-
-      if (btn.getAttribute('aria-selected') === 'false' && anyBTNActive) {
-        Object(_tabs__WEBPACK_IMPORTED_MODULE_17__["selectTabEvent"])(e, firstTabBtn);
-      }
-
-      liBTN.hidden = false; //show or hide accordion items based on the selected value of the select element
-
-      accordionHeadings.forEach(function (accordionItem) {
-        var hideTabButtonValue = accordionItem.dataset.hideTabButton;
-
-        if (hideTabButtonValue !== selectValueToIgnore && hideTabButtonValue !== value) {
-          accordionItem.setAttribute('hidden', 'true');
-        } else {
-          accordionItem.removeAttribute('hidden');
-        }
-      });
-    });
-  }); //First load set hidden to all sections from all available data-hide-tab-button
-
-  arrayDataBtnName.forEach(function (name) {
-    if (name === selectValueToIgnore) return; //Do not hide full time tabs e.g. year 1 year 2 ....
-
-    var section = tabs.querySelector(".tabs__links li[data-hide-tab-button=\"".concat(name, "\"]"));
-
-    if (section) {
-      section.hidden = true;
-    }
-  }); //Append built selects to HTML
-
-  infoWrapper.appendChild(infoSelect);
-  wrapper.appendChild(select);
-  tabWrapper.insertBefore(wrapper, tabs);
-  var keyInfoRoot = document.querySelector(KeyInfoClass);
-  if (!keyInfoRoot) return;
-  keyInfoRoot.appendChild(infoWrapper);
-}
-
-/***/ }),
-
 /***/ "./src/patterns/tabs/prepareAccordionTabs.js":
 /*!***************************************************!*\
   !*** ./src/patterns/tabs/prepareAccordionTabs.js ***!
@@ -11010,7 +10770,6 @@ var className = 'tabs',
  */
 
 function accordionize(tabs) {
-  var hideTabViaSelect = tabs.querySelector(".".concat(linksClassName)).dataset.hideTab ? true : false;
   var wrapper = document.createElement('div'),
       accordion = document.createElement('div');
   var tabVersion = tabs.getAttribute('data-version');
@@ -11037,11 +10796,6 @@ function accordionize(tabs) {
     accordionHeading.className = 'accordion__heading';
     accordionHeading.id = "accordion".concat(tabs.dataset.assetid, "-header").concat(panel.dataset.assetid);
     accordionHeading.dataset.tabid = panel.getAttribute(_aria_attributes__WEBPACK_IMPORTED_MODULE_9__["default"].labelledBy);
-
-    if (hideTabViaSelect) {
-      accordionHeading.dataset.hideTabButton = panel.dataset.coursev26YearSection;
-    }
-
     var accordionHeadingNode = heading.childNodes[0].nodeType;
     accordionHeadingNode === 3 ? accordionHeading.innerText = heading.childNodes[0].nodeValue.trim() : accordionHeading.innerText = heading.childNodes[1].nodeValue.trim();
     accordionSection.className = 'accordion__body';
@@ -11098,9 +10852,8 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var core_js_modules_web_dom_collections_for_each_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_web_dom_collections_for_each_js__WEBPACK_IMPORTED_MODULE_5__);
 /* harmony import */ var zenscroll__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! zenscroll */ "./node_modules/zenscroll/zenscroll.js");
 /* harmony import */ var zenscroll__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(zenscroll__WEBPACK_IMPORTED_MODULE_6__);
-/* harmony import */ var _hideTabViaSelect__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./hideTabViaSelect */ "./src/patterns/tabs/hideTabViaSelect.js");
-/* harmony import */ var _util__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../../util */ "./src/util.js");
-/* harmony import */ var _aria_attributes__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../../aria-attributes */ "./src/aria-attributes.js");
+/* harmony import */ var _util__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../../util */ "./src/util.js");
+/* harmony import */ var _aria_attributes__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../../aria-attributes */ "./src/aria-attributes.js");
 
 
 
@@ -11120,7 +10873,6 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-
 var className = 'tabs',
     panelClassName = className + '__panel',
     contentClassName = panelClassName + '__content',
@@ -11132,7 +10884,7 @@ var className = 'tabs',
     arrowRight = 'ArrowRight',
     arrowDown = 'ArrowDown',
     oneSecond = 1000,
-    scrollDuration = Object(_util__WEBPACK_IMPORTED_MODULE_8__["reduceMotion"])() ? 0 : oneSecond;
+    scrollDuration = Object(_util__WEBPACK_IMPORTED_MODULE_7__["reduceMotion"])() ? 0 : oneSecond;
 /**
  * Set the attributes of a tab to be selected or not selected.
  *
@@ -11143,12 +10895,12 @@ var className = 'tabs',
  */
 
 function toggleButton(button, selected) {
-  button.setAttribute(_aria_attributes__WEBPACK_IMPORTED_MODULE_9__["default"].selected, selected);
+  button.setAttribute(_aria_attributes__WEBPACK_IMPORTED_MODULE_8__["default"].selected, selected);
 
   if (selected) {
-    button.setAttribute(_aria_attributes__WEBPACK_IMPORTED_MODULE_9__["default"].current, true);
+    button.setAttribute(_aria_attributes__WEBPACK_IMPORTED_MODULE_8__["default"].current, true);
   } else {
-    button.removeAttribute(_aria_attributes__WEBPACK_IMPORTED_MODULE_9__["default"].current);
+    button.removeAttribute(_aria_attributes__WEBPACK_IMPORTED_MODULE_8__["default"].current);
   }
 }
 /**
@@ -11221,7 +10973,7 @@ function selectTabEvent(e, newTab, scrollToHeading) {
  */
 
 function keyEvents(e, tabs) {
-  var currentTab = tabs.querySelector("[".concat(_aria_attributes__WEBPACK_IMPORTED_MODULE_9__["default"].selected, "=\"true\"]")),
+  var currentTab = tabs.querySelector("[".concat(_aria_attributes__WEBPACK_IMPORTED_MODULE_8__["default"].selected, "=\"true\"]")),
       currentTabLI = currentTab.parentNode;
   var newTab = null;
 
@@ -11352,13 +11104,12 @@ function launchTabs(tabs) {
       panels = Array.from(tabs.childNodes).filter(function (node) {
     return node.className && node.className === panelClassName;
   });
-  var tabHideWithSelect = tabs.querySelector('[data-hide-tab]');
 
   if (linkItems.length === 1) {
     /**
      * don't make one tab into a tabbed section, makes no sense
      */
-    Object(_util__WEBPACK_IMPORTED_MODULE_8__["removeClass"])(tabs, className, false);
+    Object(_util__WEBPACK_IMPORTED_MODULE_7__["removeClass"])(tabs, className, false);
     return;
   }
 
@@ -11390,7 +11141,7 @@ function launchTabs(tabs) {
       var viewportWidth = window.innerWidth;
       tabs.parentElement.className === 'tabs--accordion' ? isTabAccordion = true : isTabAccordion = false; // condition 1, when hash in URL is of a 'tab /accordion'. On bigger viewports tabs are present.
 
-      if (isTabAccordion && Object(_util__WEBPACK_IMPORTED_MODULE_8__["screenWidth"])('tablet') < viewportWidth) {
+      if (isTabAccordion && Object(_util__WEBPACK_IMPORTED_MODULE_7__["screenWidth"])('tablet') < viewportWidth) {
         // Wait for DOM to load before accessing selected tab
         window.onload = function () {
           selectTab(button);
@@ -11403,11 +11154,6 @@ function launchTabs(tabs) {
         };
       }
     }
-  } //Check if tab has data-hide-tab attribute, if so call hideTabViaSelect function to hide the tab when select option is chosen
-
-
-  if (tabHideWithSelect && tabHideWithSelect.dataset.hideTab === 'true') {
-    Object(_hideTabViaSelect__WEBPACK_IMPORTED_MODULE_7__["default"])(linkItems, tabs);
   }
 }
 
