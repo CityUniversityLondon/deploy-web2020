@@ -11558,50 +11558,137 @@ function copyIconToClipboard(elem) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _util__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../../util */ "./src/util.js");
+/* harmony import */ var core_js_modules_es_string_trim_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! core-js/modules/es.string.trim.js */ "./node_modules/core-js/modules/es.string.trim.js");
+/* harmony import */ var core_js_modules_es_string_trim_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_string_trim_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var core_js_modules_es_array_for_each_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! core-js/modules/es.array.for-each.js */ "./node_modules/core-js/modules/es.array.for-each.js");
+/* harmony import */ var core_js_modules_es_array_for_each_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_for_each_js__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */ var core_js_modules_es_object_to_string_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! core-js/modules/es.object.to-string.js */ "./node_modules/core-js/modules/es.object.to-string.js");
+/* harmony import */ var core_js_modules_es_object_to_string_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_object_to_string_js__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */ var core_js_modules_es_array_includes_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! core-js/modules/es.array.includes.js */ "./node_modules/core-js/modules/es.array.includes.js");
+/* harmony import */ var core_js_modules_es_array_includes_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_includes_js__WEBPACK_IMPORTED_MODULE_3__);
+/* harmony import */ var core_js_modules_es_string_includes_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! core-js/modules/es.string.includes.js */ "./node_modules/core-js/modules/es.string.includes.js");
+/* harmony import */ var core_js_modules_es_string_includes_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_string_includes_js__WEBPACK_IMPORTED_MODULE_4__);
+/* harmony import */ var _util__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../../util */ "./src/util.js");
+
+
+
+
+
+
 
 
 /**
- * Loop autoplayed video a defined number of times.
+ * Click-to-load YouTube video, checks Cookiebot marketing consent.
  *
- * @module patterns/video/video
+ * @module patterns/video/video-v26
  * @author Web Development
  * @copyright City St George's, University of London
  */
 
 var className = 'js-emb-vid-v26';
 /**
- * Loop video as et number of times
+ * Whether marketing consent has been given.
+ * If Cookiebot isn't on the page treat consent as given.
  *
- * @param {element} video - Figure with the 'embedded-video--autoplay' class.
- * @param {element} videoEl - HTML video element.
- * @param {number} maxPlays - Maximum number of times video should play.
+ * @returns {boolean}
  */
 
-function prepareVideo(video) {
+function hasMarketingConsent() {
+  if (typeof window.Cookiebot === 'undefined') {
+    return true;
+  }
+
+  return !!(window.Cookiebot.consent && window.Cookiebot.consent.marketing);
+}
+/**
+ * Reflect current consent state on the component so CSS can show the right veil.
+ *
+ * @param {HTMLElement} video - Root element of the video component.
+ */
+
+
+function updateConsentState(video) {
+  video.setAttribute('data-marketing-consent', String(hasMarketingConsent()));
+}
+/**
+ * Replace the cover image with the YouTube iframe.
+ *
+ * @param {HTMLElement} video - Root element of the video component.
+ */
+
+
+function loadVideo(video) {
+  if (video.getAttribute('data-video-loaded') === 'true') {
+    return;
+  }
+
   var coverImage = video.querySelector('.cover-image__container');
   var insertVideoHere = video.querySelector('.youtube-video__wrapper');
   var youtubeVideoId = video.getAttribute('data-youtube-id');
-  insertVideoHere.addEventListener('click', function () {
-    coverImage.remove();
-    var youtubeVideo = Object(_util__WEBPACK_IMPORTED_MODULE_0__["createHTMLElement"])('iframe', [{
-      label: 'src',
-      val: "https://www.youtube-nocookie.com/embed/".concat(youtubeVideoId, "?rel=0&iv_load_policy=3&autoplay=1")
-    }, {
-      label: 'frameborder',
-      val: '0'
-    }, {
-      label: 'allow',
-      val: 'accelerometer; encrypted-media; gyroscope; picture-in-picture; autoplay'
-    }, {
-      label: 'allowfullscreen',
-      val: ''
-    }, {
-      label: 'title',
-      val: "YouTube video: ".concat(video.getAttribute('data-youtube-caption'))
-    }]);
-    video.setAttribute('data-video-loaded', 'true');
-    insertVideoHere.append(youtubeVideo);
+  var caption = video.querySelector('.youtube-video__caption-element--text');
+  var youtubeVideo = Object(_util__WEBPACK_IMPORTED_MODULE_5__["createHTMLElement"])('iframe', [{
+    label: 'src',
+    val: "https://www.youtube-nocookie.com/embed/".concat(youtubeVideoId, "?rel=0&iv_load_policy=3&autoplay=1")
+  }, {
+    label: 'frameborder',
+    val: '0'
+  }, {
+    label: 'allow',
+    val: 'accelerometer; encrypted-media; gyroscope; picture-in-picture; autoplay'
+  }, {
+    label: 'allowfullscreen',
+    val: ''
+  }, {
+    label: 'title',
+    val: caption ? "YouTube video: ".concat(caption.textContent.trim()) : 'YouTube video'
+  }]);
+  coverImage.remove();
+  video.setAttribute('data-video-loaded', 'true');
+  insertVideoHere.append(youtubeVideo);
+}
+/**
+ * Set up a single video component.
+ *
+ * @param {HTMLElement} video - Root element with the 'js-emb-vid-v26' class.
+ */
+
+
+function prepareVideo(video) {
+  var insertVideoHere = video.querySelector('.youtube-video__wrapper');
+  var awaitingConsent = false;
+  updateConsentState(video); // Cookiebot loads async, and consent can change at any time via the dialog
+
+  ['CookiebotOnConsentReady', 'CookiebotOnAccept', 'CookiebotOnDecline'].forEach(function (eventName) {
+    window.addEventListener(eventName, function () {
+      updateConsentState(video); // Video the user clicked before consenting: play it once they accept
+
+      if (awaitingConsent && hasMarketingConsent()) {
+        awaitingConsent = false;
+        loadVideo(video);
+      }
+    });
+  });
+  insertVideoHere.addEventListener('click', function (e) {
+    // Let the links in the cookie message do their own thing. The
+    // "accept marketing cookies" link opens Cookiebot via its href, so
+    //  play this video if they accept.
+    var link = e.target.closest('a');
+
+    if (link) {
+      if (link.getAttribute('href').includes('Cookiebot.renew')) {
+        awaitingConsent = true;
+      }
+
+      return;
+    }
+
+    if (hasMarketingConsent()) {
+      loadVideo(video);
+      return;
+    }
+
+    awaitingConsent = true;
+    window.Cookiebot.renew(); //Trigger cookie bot if user clicks the video area other than the 'accept marketing cookies' link
   });
 }
 
