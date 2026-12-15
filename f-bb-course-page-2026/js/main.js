@@ -10658,6 +10658,28 @@ function launchSlider(slider) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
+/* harmony import */ var core_js_modules_es_array_iterator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! core-js/modules/es.array.iterator.js */ "./node_modules/core-js/modules/es.array.iterator.js");
+/* harmony import */ var core_js_modules_es_array_iterator_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_iterator_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var core_js_modules_es_object_to_string_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! core-js/modules/es.object.to-string.js */ "./node_modules/core-js/modules/es.object.to-string.js");
+/* harmony import */ var core_js_modules_es_object_to_string_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_object_to_string_js__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */ var core_js_modules_es_set_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! core-js/modules/es.set.js */ "./node_modules/core-js/modules/es.set.js");
+/* harmony import */ var core_js_modules_es_set_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_set_js__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */ var core_js_modules_es_string_iterator_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! core-js/modules/es.string.iterator.js */ "./node_modules/core-js/modules/es.string.iterator.js");
+/* harmony import */ var core_js_modules_es_string_iterator_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_string_iterator_js__WEBPACK_IMPORTED_MODULE_3__);
+/* harmony import */ var core_js_modules_web_dom_collections_iterator_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! core-js/modules/web.dom-collections.iterator.js */ "./node_modules/core-js/modules/web.dom-collections.iterator.js");
+/* harmony import */ var core_js_modules_web_dom_collections_iterator_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_web_dom_collections_iterator_js__WEBPACK_IMPORTED_MODULE_4__);
+/* harmony import */ var core_js_modules_es_array_for_each_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! core-js/modules/es.array.for-each.js */ "./node_modules/core-js/modules/es.array.for-each.js");
+/* harmony import */ var core_js_modules_es_array_for_each_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_es_array_for_each_js__WEBPACK_IMPORTED_MODULE_5__);
+/* harmony import */ var core_js_modules_web_dom_collections_for_each_js__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! core-js/modules/web.dom-collections.for-each.js */ "./node_modules/core-js/modules/web.dom-collections.for-each.js");
+/* harmony import */ var core_js_modules_web_dom_collections_for_each_js__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_web_dom_collections_for_each_js__WEBPACK_IMPORTED_MODULE_6__);
+
+
+
+
+
+
+
+
 
 
 /**
@@ -10671,10 +10693,53 @@ var className = 'sticky-cta',
     offset = 20; // same as the CSS bottom value
 
 /**
+ * Optionally hides the floating button while another element is in view,
+ * e.g. an apply button at the top of the page. Link it with
+ * data-sticky-cta-hide-while="<selector>" on the .sticky-cta element.
+ *
+ *
+ * @param {HTMLElement} cta - The sticky CTA element.
+ * @param {HTMLElement} dock - The dock wrapping the CTA.
+ */
+
+function initHideWhile(cta, dock) {
+  var selector = cta.dataset.stickyCtaHideWhile;
+
+  if (!selector) {
+    return;
+  }
+
+  var targets;
+
+  try {
+    targets = document.querySelectorAll(selector);
+  } catch (e) {
+    return; // invalid selector
+  }
+
+  if (!targets.length) {
+    return;
+  }
+
+  var visible = new Set(); // hidden from the start, until the observer reports the target is out of view
+
+  dock.classList.add('is-hidden');
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      return entry.isIntersecting ? visible.add(entry.target) : visible["delete"](entry.target);
+    });
+    dock.classList.toggle('is-hidden', visible.size > 0);
+  });
+  targets.forEach(function (target) {
+    return observer.observe(target);
+  });
+}
+/**
  * Floats the button until its dock slot scrolls into place, then docks it.
  *
  * @param {HTMLElement} cta - The sticky CTA element.
  */
+
 
 function initStickyCta(cta) {
   var dock = cta.closest(".".concat(className, "__dock")) || document.querySelector(".".concat(className, "__dock"));
@@ -10683,10 +10748,13 @@ function initStickyCta(cta) {
     return;
   }
 
-  var update = function update() {
-    var dockBottom = dock.getBoundingClientRect().bottom; // dock once the slot has reached the button's floating position (or gone above it)
+  initHideWhile(cta, dock);
 
-    cta.classList.toggle('is-docked', dockBottom <= window.innerHeight - offset);
+  var update = function update() {
+    // dock once the slot has reached the button's floating position (or gone above it)
+    var docked = dock.getBoundingClientRect().bottom <= window.innerHeight - offset;
+    cta.classList.toggle('is-docked', docked);
+    dock.classList.toggle('is-docked', docked);
   }; // keep the dock the same height as the button, so the space is always kept
 
 
