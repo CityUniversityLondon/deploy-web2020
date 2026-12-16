@@ -3711,14 +3711,14 @@ function launch(emblaNode) {
   var removeThumbs = Object(_thumbs__WEBPACK_IMPORTED_MODULE_13__["setupThumbs"])(emblaNode, mainSlider, {
     create: Object(_options__WEBPACK_IMPORTED_MODULE_10__["getDataValue"])(emblaNode, 'carouselCreateThumbs', false)
   });
-  var removeDotsremoveThumbs = Object(_dots__WEBPACK_IMPORTED_MODULE_14__["setupDots"])(emblaNode, mainSlider, {
+  var removeDots = Object(_dots__WEBPACK_IMPORTED_MODULE_14__["setupDots"])(emblaNode, mainSlider, {
     create: Object(_options__WEBPACK_IMPORTED_MODULE_10__["getDataValue"])(emblaNode, 'carouselCreateDots', false)
   });
   var removeAccessibility = setupAccessibility(mainSlider);
   mainSlider.on('destroy', function () {
     removeArrows();
     removeThumbs();
-    removeDotsremoveThumbs();
+    removeDots();
     removeAccessibility();
   });
 }
