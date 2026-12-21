@@ -2556,6 +2556,7 @@ function launchDialog(modal) {
           dialogTopicP = document.createElement('p'),
           hr = document.createElement('hr');
       var listHeader = list.firstElementChild,
+          listCredit = list.querySelector('.courses-v26__modules__credits'),
           listContent = list.lastElementChild;
       var dialog = document.createElement('dialog');
       dialog.classList.add('side-modal');
@@ -2588,7 +2589,8 @@ function launchDialog(modal) {
       listOpenDialogButtonSpan.classList.add('inline-text');
       listOpenDialogButton.appendChild(listOpenDialogButtonSpan);
       listOpenDialogButtonSpan.textContent = listHeader.textContent.trim();
-      listHeader.remove(); //open dialog button credits
+      listHeader.remove();
+      listCredit.remove(); //open dialog button credits
 
       if (listModuleCredits) {
         listOpenDialogButtonCredits.classList.add('courses-v26__modules__credits');
